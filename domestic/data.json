@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "contentVersion": "2026.11.02.2",
-  "generatedAt": "2026-11-02T13:30:31.296415Z",
+  "generatedAt": "2026-11-02T14:52:50.560148Z",
   "timezone": "Asia/Shanghai",
   "snapshot": {
     "asOf": "2026-11-01T01:50:00+08:00",
@@ -590,8 +590,8 @@
       "name": "第 2 端 · GitHub Pages (TOSWIM官方库)",
       "role": "全球极速 CDN · Git 版本历史回溯 · 零厂商锁定",
       "status": "已上线",
-      "url": "https://toswim.github.io/toswim-operations-plan/",
-      "note": "主入口直达国内七平台站；海外六平台镜像位于 /overseas/"
+      "url": "https://toswim.github.io/domestic/",
+      "note": "国内站 toswim.github.io/domestic/ · 海外站 toswim.github.io/overseas/ · 入口页 toswim.github.io"
     },
     {
       "id": "cg-site",
