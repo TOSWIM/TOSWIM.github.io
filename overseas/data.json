@@ -1,0 +1,1058 @@
+{
+  "schemaVersion": "1.0",
+  "contentVersion": "2026.10.22.24",
+  "generatedAt": "2026-11-02T13:18:50.468892Z",
+  "timezone": "Asia/Shanghai",
+  "snapshot": {
+    "asOf": "2026-11-02T10:43:36.443582+00:00",
+    "operatingDate": "2026-11-02",
+    "week": "2026-W45",
+    "day": {
+      "native": 12,
+      "due": 0,
+      "future": 0,
+      "held": 0,
+      "target": 12
+    },
+    "weekCounts": {
+      "native": 12,
+      "due": 0,
+      "future": 72,
+      "held": 0,
+      "coverage": 84,
+      "target": 84,
+      "gap": 0,
+      "knownObjects": 84
+    },
+    "perPlatform": {
+      "x": {
+        "native": 2,
+        "due": 0,
+        "future": 12,
+        "held": 0,
+        "target": 14,
+        "gap": 0
+      },
+      "instagram": {
+        "native": 2,
+        "due": 0,
+        "future": 12,
+        "held": 0,
+        "target": 14,
+        "gap": 0
+      },
+      "facebook": {
+        "native": 2,
+        "due": 0,
+        "future": 12,
+        "held": 0,
+        "target": 14,
+        "gap": 0
+      },
+      "youtube": {
+        "native": 2,
+        "due": 0,
+        "future": 12,
+        "held": 0,
+        "target": 14,
+        "gap": 0
+      },
+      "pinterest": {
+        "native": 2,
+        "due": 0,
+        "future": 12,
+        "held": 0,
+        "target": 14,
+        "gap": 0
+      },
+      "tiktok": {
+        "native": 2,
+        "due": 0,
+        "future": 12,
+        "held": 0,
+        "target": 14,
+        "gap": 0
+      }
+    },
+    "historical": {
+      "satisfied": 42,
+      "total": 50,
+      "future": 0,
+      "due": 0,
+      "other": 8,
+      "scheduledTargets": []
+    },
+    "metricCheckpoints": {
+      "ordinary": 302,
+      "W42": 56,
+      "direct": 78,
+      "oldFailed": 3
+    },
+    "lastRegularVerifiedAt": "2026-11-02T10:39:17.810Z",
+    "lastHistoricalVerifiedAt": "2026-10-23T23:38:26Z"
+  },
+  "accounts": [
+    {
+      "key": "x",
+      "label": "X",
+      "handle": "@TOSWIM_Founder",
+      "url": "https://x.com/TOSWIM_Founder",
+      "route": "原生 Media Studio 排期；原帖核验后记为已发布"
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram",
+      "handle": "@toswim_founder",
+      "url": "https://www.instagram.com/toswim_founder/",
+      "route": "Metricool 排期；Instagram 原帖独立核验"
+    },
+    {
+      "key": "facebook",
+      "label": "Facebook",
+      "handle": "Mr.TOSWIM 主理人主页",
+      "url": "https://www.facebook.com/profile.php?id=61595471393549",
+      "route": "Metricool 排期；Facebook Reel 独立核验"
+    },
+    {
+      "key": "youtube",
+      "label": "YouTube",
+      "handle": "@TOSWIM_Founder",
+      "url": "https://www.youtube.com/@TOSWIM_Founder",
+      "route": "Metricool 排期；YouTube Shorts 原帖独立核验"
+    },
+    {
+      "key": "pinterest",
+      "label": "Pinterest",
+      "handle": "@toswim_founder",
+      "url": "https://www.pinterest.com/toswim_founder/",
+      "route": "Metricool 排期；视频 Pin 原帖独立核验"
+    },
+    {
+      "key": "tiktok",
+      "label": "TikTok",
+      "handle": "@toswim_founder",
+      "url": "https://www.tiktok.com/@toswim_founder",
+      "route": "原生 TikTok Studio 排期并保存3:4同作封面；原帖到点独立核验"
+    }
+  ],
+  "rows": [
+    {
+      "date": "2026-11-02",
+      "time": "08:00",
+      "theme": "潮汐褶皱 · TIDAL RELIEF",
+      "workId": "W002",
+      "sourceLabel": "统一发布库 · 产品测试线",
+      "platforms": {
+        "x": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T08:00:00+08:00",
+          "verifiedAt": "2026-11-02T00:26:13.178510+00:00",
+          "permalink": "https://x.com/TOSWIM_Founder/status/2117044015509995549"
+        },
+        "instagram": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T08:00:00+08:00",
+          "verifiedAt": "2026-11-02T00:57:00.421946+00:00",
+          "permalink": "https://www.instagram.com/reel/DfN-UocijR6/"
+        },
+        "facebook": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T08:00:00+08:00",
+          "verifiedAt": "2026-11-02T00:57:00.421946+00:00",
+          "permalink": "https://www.facebook.com/reel/1587726436492559"
+        },
+        "youtube": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T08:00:00+08:00",
+          "verifiedAt": "2026-11-02T00:26:13.178510+00:00",
+          "permalink": "https://www.youtube.com/shorts/87P0ssY5fvk"
+        },
+        "pinterest": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T08:00:00+08:00",
+          "verifiedAt": "2026-11-02T01:17:21.054410+00:00",
+          "permalink": "https://es.pinterest.com/pin/1087830485030025197/"
+        },
+        "tiktok": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T08:00:00+08:00",
+          "verifiedAt": "2026-11-02T00:26:13.178510+00:00",
+          "permalink": "https://www.tiktok.com/@toswim_founder/video/7703258255585332510"
+        }
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "time": "18:00",
+      "theme": "大熊猫泡温泉 · WILD SPA",
+      "workId": "MN01",
+      "sourceLabel": "统一发布库 · Manus制作线",
+      "platforms": {
+        "x": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T18:00:00+08:00",
+          "verifiedAt": "2026-11-02T10:31:03Z",
+          "permalink": "https://x.com/TOSWIM_Founder/status/2117195019148812446"
+        },
+        "instagram": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T18:00:00+08:00",
+          "verifiedAt": "2026-11-02T10:31:03Z",
+          "permalink": "https://www.instagram.com/reels/DfPDJeNiSfd/"
+        },
+        "facebook": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T18:00:00+08:00",
+          "verifiedAt": "2026-11-02T10:31:03Z",
+          "permalink": "https://www.facebook.com/reel/1435715398129036"
+        },
+        "youtube": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T18:00:00+08:00",
+          "verifiedAt": "2026-11-02T10:34:47.647Z",
+          "permalink": "https://www.youtube.com/shorts/QiJLv5PN178"
+        },
+        "pinterest": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T18:00:00+08:00",
+          "verifiedAt": "2026-11-02T10:39:17.810Z",
+          "permalink": "https://es.pinterest.com/pin/1087830485030056412/"
+        },
+        "tiktok": {
+          "state": "verified",
+          "scheduledAt": "2026-11-02T18:00:00+08:00",
+          "verifiedAt": "2026-11-02T10:31:03Z",
+          "permalink": "https://www.tiktok.com/@toswim_founder/video/7703260588637490463"
+        }
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "time": "08:00",
+      "theme": "海盐水线 · SEA SALT WATERLINE",
+      "workId": "W003",
+      "sourceLabel": "统一发布库 · 产品测试线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "time": "18:00",
+      "theme": "好朋狗们 · FRIENDLY DOGS",
+      "workId": "243",
+      "sourceLabel": "统一发布库 · 本地创作线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-03T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "time": "08:00",
+      "theme": "环礁腰封 · ATOLL BAND",
+      "workId": "W005",
+      "sourceLabel": "统一发布库 · 产品测试线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "time": "18:00",
+      "theme": "黑珍珠千金 · CHAMPAGNE FAIRY",
+      "workId": "270",
+      "sourceLabel": "统一发布库 · 本地创作线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-04T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "time": "08:00",
+      "theme": "跃水长虹 · LEAP ARC",
+      "workId": "W006",
+      "sourceLabel": "统一发布库 · 产品测试线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "time": "18:00",
+      "theme": "长颈鹿泡温泉 · WILD SPA",
+      "workId": "MN05",
+      "sourceLabel": "统一发布库 · Manus制作线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-05T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "time": "08:00",
+      "theme": "帆影长袖 · SAIL SLEEVE",
+      "workId": "W007",
+      "sourceLabel": "统一发布库 · 产品测试线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "time": "18:00",
+      "theme": "冰雪黑精灵 · ICE CRYSTAL ELF",
+      "workId": "271",
+      "sourceLabel": "统一发布库 · 本地创作线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-06T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "time": "08:00",
+      "theme": "藏青方印 · SQUARE SEAL",
+      "workId": "W008",
+      "sourceLabel": "统一发布库 · 产品测试线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "time": "18:00",
+      "theme": "霸王龙泡温泉 · WILD SPA",
+      "workId": "MN07",
+      "sourceLabel": "统一发布库 · Manus制作线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-07T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "time": "08:00",
+      "theme": "烟紫侧线 · LATERAL LINE",
+      "workId": "W009",
+      "sourceLabel": "统一发布库 · 产品测试线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T08:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "time": "18:00",
+      "theme": "甜酷紫罗兰 · VIOLET BUN FAIRY",
+      "workId": "272",
+      "sourceLabel": "统一发布库 · 本地创作线",
+      "platforms": {
+        "x": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "instagram": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "facebook": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "youtube": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "pinterest": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        },
+        "tiktok": {
+          "state": "scheduled",
+          "scheduledAt": "2026-11-08T18:00:00+08:00",
+          "verifiedAt": null,
+          "permalink": null
+        }
+      }
+    }
+  ],
+  "updates": [
+    {
+      "version": "2026.10.22.1",
+      "date": "2026-10-22",
+      "title": "海外六平台运营站首版",
+      "detail": "本周原帖已核验 76 条、到点待核 0 条、有效未来 74 条；覆盖 150/168，暂缓草稿 2 条另列。"
+    },
+    {
+      "version": "2026.10.22.2",
+      "date": "2026-10-22",
+      "title": "运营事实与排期快照更新",
+      "detail": "本周原帖已核验 76 条、到点待核 0 条、有效未来 74 条；覆盖 150/168，暂缓草稿 2 条另列。"
+    },
+    {
+      "version": "2026.10.22.3",
+      "date": "2026-10-22",
+      "title": "补充选品来源与渠道扩展机制",
+      "detail": "新增独立选品来源清单，列明品牌视频站、飞书授权素材群和本地视频发布库；每个主题显示来源，未来渠道按登记状态持续扩充。运营核验数字未因本次站点编辑改变。"
+    },
+    {
+      "version": "2026.10.22.4",
+      "date": "2026-10-23",
+      "title": "晨检更新：ONE RELAY审核恢复后补核",
+      "detail": "10月22日的24个常规目标现已全部核验，其中TikTok《ONE RELAY》在10月23日07:20确认公开后补核；不据此推定昨晚已准时公开。今晨已核对10月23日的24条未来预约，素材新候选仅登记待审，普通E指标保留已取得的69项。"
+    },
+    {
+      "version": "2026.10.22.5",
+      "date": "2026-10-23",
+      "title": "运营事实与排期快照更新",
+      "detail": "10月23日08点 ONE PINHOLE 六平台原帖已实际核验；本周88条已验、62条有效未来，覆盖150/168、缺18，2条时间异常草稿单列。普通视频指标新增11项：6项首24小时、5项首72小时，累计80项；有限历史仍41/50、今日14点既有预约单列。选品来源清单与持续扩充说明保持。"
+    },
+    {
+      "version": "2026.10.22.6",
+      "date": "2026-10-23",
+      "title": "品牌站入口更新",
+      "detail": "按本人最新指定，品牌站入口更新为 https://toswim.mr-toswim.chatgpt.site/；选品来源清单与持续扩充说明保持。本次入口变更本身不表示新增运营取数或素材全库扫描，运营快照与原有证据日期保留。"
+    },
+    {
+      "version": "2026.10.22.7",
+      "date": "2026-10-23",
+      "title": "运营事实与排期快照更新",
+      "detail": "10月23日12点 ONE SPREAD 六平台原帖完成真实核验；今日12条已验、12条未来。本周94条已验、56条未来，覆盖150/168，缺18、暂缓草稿2另列。普通视频指标新增12项到龄观察，累计92项；有限历史41/50及今日14点既有预约单列。新品牌站入口与持续扩展的选品来源清单保持。"
+    },
+    {
+      "version": "2026.10.22.8",
+      "date": "2026-10-23",
+      "title": "补充品牌影片的创作来源",
+      "detail": "明确“视频顾问（视频BP）→创作TOSWIM Logo品宣视频”与品牌视频站、本地影片库及E盘归档的对应关系；同作品跨入口按版本去重。排期随时间到点显示为待核，本次未增加原帖核验或指标采样。"
+    },
+    {
+      "version": "2026.10.22.9",
+      "date": "2026-10-24",
+      "title": "晨检与昨日原帖补核登记",
+      "detail": "补核昨日12条常规原帖及CU05历史视频，未重发。普通运营检查点116、点名作品72、W42检查点56分别记账；本次时点今日08点6项到点待核，未来排期18项。保留原帖、指标与来源各自的实际证据时间。"
+    },
+    {
+      "version": "2026.10.22.10",
+      "date": "2026-10-24",
+      "title": "08点六原帖核验与12项到龄指标",
+      "detail": "E104 ONE MIRROR08点六原帖已逐项核验并登记。今日常规6已验、0到点待核、18未来；本周112已验与0待核、38未来合计150/168覆盖，缺18。普通运营检查点实际116→128，仅新增E137首24与E173首72共12项；点名72、W42固定56另账。保留来源清单、制作出处去重与各自真实原帖、指标、队列、来源证据时间。"
+    },
+    {
+      "version": "2026.10.22.11",
+      "date": "2026-10-24",
+      "title": "12点六原帖核验与实际到龄指标",
+      "detail": "E136 ONE FLOCK12点六原帖已逐项核验并登记。今日常规12已验、0到点待核、12未来；本周118已验、0待核与32未来合计150/168覆盖，缺18。普通运营检查点当前134；本轮实际新增6项：ONE FOOT首72小时。点名72、W42固定56另账。保留来源清单、制作出处去重及各自真实原帖、指标、队列、来源证据时间。"
+    },
+    {
+      "version": "2026.10.22.12",
+      "date": "2026-10-24",
+      "title": "18点六原帖核验与实际到龄指标",
+      "detail": "E038 ONE CHANNEL18点六原帖已逐项核验并登记。今日常规18已验、0到点待核、6未来；本周124已验、0待核与26未来合计150/168覆盖，缺18。普通运营检查点当前140；本轮实际新增6项：ONE SPREAD首24小时。点名72、W42固定56另账。保留来源清单、制作出处去重及各自真实原帖、指标、队列、来源证据时间。"
+    },
+    {
+      "version": "2026.10.22.13",
+      "date": "2026-10-24",
+      "title": "21点六原帖核验、日终汇总与实际到龄指标",
+      "detail": "E067 ONE NOTE21点六原帖已逐项核验并登记。今日常规24已验、0到点待核、0未来；本周130已验、0待核与20未来合计150/168覆盖，缺18。普通运营检查点当前152；本轮实际新增12项：SIX PAWS首72小时、ONE TO DO首72小时。点名72、W42固定56另账。日终六平台各4条真实原帖明细保留原核验时间，既有队列结果不算本轮新发布动作。保留来源清单、制作出处去重及各自真实原帖、指标、队列、来源证据时间。"
+    },
+    {
+      "version": "2026.10.22.14",
+      "date": "2026-10-25",
+      "title": "管合发分：统一片库准入与唯一总台账",
+      "detail": "按10月25日确认的新规则实行管合发分：国内七平台与海外六平台共用00_发布库及唯一总台账，覆盖泳镜侠、Manus MN、品牌LOGO和测款W供片线。海外以华人为主，已统一准入的原片保留画面、配乐、中文字幕／配音及片尾，只适配封面格式。此次为政策更新，保留10月24日运营快照与所有真实核验时间。"
+    },
+    {
+      "version": "2026.10.22.15",
+      "date": "2026-10-26",
+      "title": "W44执行快照与公开维护范围更新",
+      "detail": "W44为28主题168本地计划，已登记有效预约与原帖0；10月26日24格过点未建，后续144格仍是本地计划。本人确认保持公开并继续维护；六行台账已最小追加，旧核验时间保留。普通248、点名75、W42固定56及历史42/50均保各自实际证据日期。"
+    },
+    {
+      "version": "2026.10.22.16",
+      "date": "2026-10-26",
+      "title": "SIX FIGURES首168小时检查点实际登记",
+      "detail": "仅新增Pinterest作品079首168小时的一个观察，普通248→249；实际请求13:54:39Z、响应13:54:43Z。曝光1与MRC视频观看1分列，保存和点击均0；平均39秒只留原始值，不推完播或因果。点名75、W42固定56及历史42/50保原证据，未新增原帖或预约。"
+    },
+    {
+      "version": "2026.10.22.17",
+      "date": "2026-11-02",
+      "title": "运营事实与排期快照更新",
+      "detail": "本周原帖已核验 0 条、到点待核 0 条、有效未来 12 条；覆盖 12/84，暂缓草稿 0 条另列。"
+    },
+    {
+      "version": "2026.10.22.18",
+      "date": "2026-11-02",
+      "title": "运营事实与排期快照更新",
+      "detail": "本周原帖已核验 0 条、到点待核 0 条、有效未来 57 条；覆盖 57/84，暂缓草稿 0 条另列。"
+    },
+    {
+      "version": "2026.10.22.19",
+      "date": "2026-11-02",
+      "title": "运营事实与排期快照更新",
+      "detail": "本周原帖已核验 3 条、到点待核 3 条、有效未来 78 条；覆盖 84/84，暂缓草稿 0 条另列。"
+    },
+    {
+      "version": "2026.10.22.20",
+      "date": "2026-11-02",
+      "title": "运营事实与排期快照更新",
+      "detail": "本周原帖已核验 5 条、到点待核 1 条、有效未来 78 条；覆盖 84/84，暂缓草稿 0 条另列。"
+    },
+    {
+      "version": "2026.10.22.21",
+      "date": "2026-11-02",
+      "title": "运营事实与排期快照更新",
+      "detail": "本周原帖已核验 6 条、到点待核 0 条、有效未来 78 条；覆盖 84/84，暂缓草稿 0 条另列。"
+    },
+    {
+      "version": "2026.10.22.22",
+      "date": "2026-11-02",
+      "title": "点名作品240《泳镜简史 · ONE FORK》六平台原帖已核验",
+      "detail": "新增六条已核验原帖链接；原片音画保留，点名直发单列。本周84个常规目标、各原帖首验时间与正式指标口径保持。"
+    },
+    {
+      "version": "2026.10.22.23",
+      "date": "2026-11-02",
+      "title": "2026-W46已选14个主题，已预约12/84",
+      "detail": "已接受预约逐项独立读回；另72条为本地计划。6条实际提前量不足168小时，如实保留。本周原帖、点名240与正式指标证据时间保持。"
+    },
+    {
+      "version": "2026.10.22.24",
+      "date": "2026-11-02",
+      "title": "2026-W46已选14个主题，已预约18/84",
+      "detail": "本周原帖已核验12条、到点待核0条、有效未来72条，覆盖84/84。下周已接受预约逐项独立读回；另66条为本地计划。6条实际提前量不足168小时，如实保留。点名240与正式指标按各自原证据时间单列。"
+    }
+  ],
+  "latestNamed": {
+    "workId": "240",
+    "title": "泳镜简史 · ONE FORK",
+    "durationSeconds": 161,
+    "verifiedAt": "2026-11-02T03:11:40Z",
+    "links": [
+      {
+        "platform": "x",
+        "url": "https://x.com/TOSWIM_Founder/status/2117081256328560784",
+        "firstProofAt": "2026-11-02T03:04:14.888781+00:00"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DfOQbzejgxA/",
+        "firstProofAt": "2026-11-02T02:55:29Z"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/reel/1609709860893211",
+        "firstProofAt": "2026-11-02T03:04:14.888781+00:00"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/shorts/fEAom0r40pQ",
+        "firstProofAt": "2026-11-02T03:04:14.888781+00:00"
+      },
+      {
+        "platform": "pinterest",
+        "url": "https://es.pinterest.com/pin/1087830485030034957/",
+        "firstProofAt": "2026-11-02T03:11:40Z"
+      },
+      {
+        "platform": "tiktok",
+        "url": "https://www.tiktok.com/@toswim_founder/video/7703394913009929502",
+        "firstProofAt": "2026-11-02T02:55:29Z"
+      }
+    ]
+  },
+  "nextWeek": {
+    "week": "2026-W46",
+    "asOf": "2026-11-02T13:14:05.285510+00:00",
+    "topics": 14,
+    "target": 84,
+    "accepted": 18,
+    "unsubmitted": 66,
+    "strictLeadMet": 12,
+    "strictLeadShortfall": 6,
+    "perPlatform": {
+      "x": 3,
+      "instagram": 3,
+      "facebook": 3,
+      "youtube": 3,
+      "pinterest": 3,
+      "tiktok": 3
+    },
+    "rows": [
+      {
+        "workId": "W004",
+        "title": "SHIMMER BACK | A Different View of Swimwear | TOSWIM",
+        "scheduledAt": "2026-11-09T08:00:00+08:00",
+        "accepted": 6
+      },
+      {
+        "workId": "MN02",
+        "title": "WILD SPA | A Polar Bear Takes a Quiet Pause | TOSWIM",
+        "scheduledAt": "2026-11-09T18:00:00+08:00",
+        "accepted": 6
+      },
+      {
+        "workId": "178",
+        "title": "ONE TOE | The Instant Between Two Swimmers | TOSWIM",
+        "scheduledAt": "2026-11-10T08:00:00+08:00",
+        "accepted": 6
+      },
+      {
+        "workId": "MN03",
+        "title": "WILD SPA | A Tiger Takes a Quiet Pause | TOSWIM",
+        "scheduledAt": "2026-11-10T18:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "W010",
+        "title": "CROSS BAND | Six Letters Across Two Straps | TOSWIM",
+        "scheduledAt": "2026-11-11T08:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "MN04",
+        "title": "WILD SPA | A Gentle Pause for a Larger Guest | TOSWIM",
+        "scheduledAt": "2026-11-11T18:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "155",
+        "title": "ONE SHIRT | How Much Do Others Notice? | TOSWIM",
+        "scheduledAt": "2026-11-12T08:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "MN06",
+        "title": "WILD SPA | A White Rabbit and a Warm Pool | TOSWIM",
+        "scheduledAt": "2026-11-12T18:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "158",
+        "title": "ONE STAMP | A Head Start on the Same Goal | TOSWIM",
+        "scheduledAt": "2026-11-13T08:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "MN10",
+        "title": "WILD SPA | A Mountain Pause, a Moment for Yourself | TOSWIM",
+        "scheduledAt": "2026-11-13T18:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "273",
+        "title": "MINT SWAN FAIRY | Mint Green by the Water | TOSWIM",
+        "scheduledAt": "2026-11-14T08:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "MN11",
+        "title": "WILD SPA | Still Water, Moving Thoughts | TOSWIM",
+        "scheduledAt": "2026-11-14T18:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "159",
+        "title": "ONE DECOY | When Two Options Become Three | TOSWIM",
+        "scheduledAt": "2026-11-15T08:00:00+08:00",
+        "accepted": 0
+      },
+      {
+        "workId": "274",
+        "title": "FROST INK WAVE | White and Black by the Water | TOSWIM",
+        "scheduledAt": "2026-11-15T18:00:00+08:00",
+        "accepted": 0
+      }
+    ]
+  }
+}
