@@ -28,3 +28,91 @@ html[data-theme=dark]{--ground:#0a1216;--surface:#111c21;--raised:#15222a;--ink:
 
 /* Expansion is separate from historical video counts. */
 .platform-tabs{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:0}.platform-tab{border-bottom:1px solid var(--hair)}.expansion-table table{min-width:880px;font-size:14px}.expansion-table th:first-child{width:12%}.expansion-table td:nth-child(2){width:27%;overflow-wrap:anywhere}.expansion-table td:nth-child(3){width:34%}.expansion-table a,.reservation a{color:var(--aqua);text-decoration:underline;text-underline-offset:3px}.expansion-table p{margin:8px 0 0}.seat-number,.evidence-date{display:block;font-size:13px;color:var(--ink2);font-weight:400;margin-top:5px}.status-ready{color:var(--aqua)}.status-pending{color:var(--warn)}.matrix-layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:28px 0}.matrix-layers h3{font-size:18px;margin-bottom:10px}.matrix-layers p,.reservation p{font-size:16px;color:var(--ink2)}.reservation{padding:22px;border:1px solid var(--hair);border-radius:12px;background:var(--surface)}.reservation h3{margin-bottom:12px}.expansion-section>.section-head p{font-size:16px}.expansion-section .stamp{white-space:normal}.hero-tags .tag{white-space:normal}.platform-account{overflow-wrap:anywhere}@media(max-width:700px){.matrix-layers{grid-template-columns:1fr;gap:18px}.platform-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.platform-tab{font-size:14px}.reservation{padding:18px}.expansion-table{max-width:100%}}@media(max-width:360px){.platform-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Global publishing rules */
+.governance > h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.55rem, 3.2vw, 2.06rem);
+  line-height: 1.35;
+}
+.gov-summary {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--hair);
+  border-radius: 14px;
+  background: var(--aqua-soft);
+}
+.gov-summary h3 {
+  color: var(--ink2);
+  font-size: 1rem;
+}
+.gov-summary blockquote {
+  max-width: 34em;
+  margin: .45rem 0 .85rem;
+  color: var(--ink);
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.55;
+}
+.gov-summary p, .governance dd, .gov-limits p {
+  margin: 0;
+  color: var(--ink2);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.gov-summary p { max-width: 46em; }
+.gov-maxim-line { display: block; }
+.gov-maxim-line > span { display: inline-block; white-space: nowrap; }
+.gov-comparison, .gov-people {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+}
+.gov-comparison, .gov-roles, .gov-limits { margin-top: 1.75rem; }
+.gov-rule-group, .gov-limits {
+  min-width: 0;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--hair);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.governance h3 { line-height: 1.45; }
+.gov-rules, .gov-people { margin: .85rem 0 0; }
+.gov-rules > div, .gov-people > div {
+  padding: .85rem 0;
+  border-top: 1px solid var(--hair);
+}
+.gov-rules > div:last-child, .gov-people > div:last-child { padding-bottom: 0; }
+.governance dt { margin: 0 0 .25rem; font-weight: 700; }
+.gov-people { row-gap: 0; }
+.gov-limits h3, .gov-limits li::marker { color: var(--loss); }
+.gov-limits ol { margin: .85rem 0 0; padding-left: 1.55rem; }
+.gov-limits li { margin: 0; padding: .7rem 0 .7rem .2rem; border-top: 1px solid var(--hair); }
+.gov-limits li:last-child { padding-bottom: 0; }
+.gov-limits li::marker { font-weight: 700; }
+.gov-limits p { margin-top: .15rem; }
+.governance code {
+  font: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.governance-ref { color: var(--aqua); text-underline-offset: .2em; text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .gov-comparison, .gov-people { grid-template-columns: minmax(0, 1fr); }
+  .topbar nav { display: flex; margin-inline-start: auto; }
+  .topbar nav a { display: none; }
+  .topbar nav .nav-governance {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: .35rem;
+    color: var(--aqua);
+    font-size: .9rem;
+    font-weight: 600;
+  }
+}
+@media print {
+  .gov-comparison, .gov-people { display: block; }
+  .gov-rule-group + .gov-rule-group { margin-top: 1rem; }
+  .gov-rules > div, .gov-people > div, .gov-limits li, .gov-summary { break-inside: avoid; }
+}

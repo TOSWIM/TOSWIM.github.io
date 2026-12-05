@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "contentVersion": "2026.10.22.38",
+  "contentVersion": "2026.10.22.39",
   "generatedAt": "2026-11-07T00:41:48.747499Z",
   "timezone": "Asia/Shanghai",
   "snapshot": {
@@ -995,6 +995,12 @@
       "date": "2026-12-06",
       "title": "按 AG-066 同步13席已入网与 WhatsApp 方案 A 预留",
       "detail": "新增 Threads、LinkedIn、Substack、Strava、Quora、Snapchat 六席真实公开入口和0帖冷启动基线；LinkedIn实名审核中，WhatsApp第14席未开通。同步纯原生路径、三层运营架构及12月5日AG交接增量。原平台历史证据、时间与排期统计保留，不向新增席位扩算。"
+    },
+    {
+      "version": "2026.10.22.39",
+      "date": "2026-12-06",
+      "title": "新增「管合发分 · 全球发布与协同规则」",
+      "detail": "顶栏「发布规则」可直接查看一句话总纲、四项统一、五项独立、四方协作分工和五条全员红线。"
     }
   ],
   "latestNamed": {
