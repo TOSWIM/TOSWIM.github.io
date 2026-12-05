@@ -1,0 +1,516 @@
+{
+  "schemaVersion": "1.0",
+  "updatedOn": "2026-12-06",
+  "title": "主理人泳镜侠 · 海外13席运营规划",
+  "source": {
+    "id": "AG-066",
+    "date": "2026-12-06",
+    "handoffAt": "2026-12-06T04:08:00+08:00",
+    "label": "AG 实测交接与账号总表",
+    "verification": "采用 AG 已完成的验收记录；本站更新不表示重新登录或重新核验社交平台。"
+  },
+  "enrolledCount": 13,
+  "reservedCount": 1,
+  "videoPlatforms": [
+    "x",
+    "instagram",
+    "facebook",
+    "youtube",
+    "pinterest",
+    "tiktok",
+    "reddit"
+  ],
+  "communityPlatforms": [
+    "reddit",
+    "strava",
+    "quora"
+  ],
+  "expansionVideoCandidates": [
+    "threads",
+    "linkedin",
+    "snapchat"
+  ],
+  "accounts": [
+    {
+      "key": "youtube",
+      "label": "YouTube",
+      "handle": "@TOSWIM_Founder",
+      "url": "https://www.youtube.com/@TOSWIM_Founder",
+      "route": "原生 YouTube Studio；Shorts 与横屏作品分别记录。",
+      "owner": "AG · 海外平台发布中枢",
+      "seat": 1,
+      "cohort": "existing",
+      "layer": "video",
+      "status": "native_operational_reported",
+      "statusLabel": "原生发布已入网",
+      "statusSource": "AG-066 与账号总表（2026-12-06）",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram",
+      "handle": "@toswim_founder",
+      "url": "https://www.instagram.com/toswim_founder/",
+      "route": "原生 Meta Business Suite / Instagram；发布与排期由 AG 海外发布中枢执行。",
+      "owner": "AG · 海外平台发布中枢",
+      "seat": 2,
+      "cohort": "existing",
+      "layer": "video",
+      "status": "native_operational_reported",
+      "statusLabel": "原生发布已入网",
+      "statusSource": "AG-066 与账号总表（2026-12-06）",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+    },
+    {
+      "key": "tiktok",
+      "label": "TikTok",
+      "handle": "@toswim_founder",
+      "url": "https://www.tiktok.com/@toswim_founder",
+      "route": "原生 TikTok Studio；按网页端实际可用预约窗口分批执行。",
+      "owner": "AG · 海外平台发布中枢",
+      "seat": 3,
+      "cohort": "existing",
+      "layer": "video",
+      "status": "native_operational_reported",
+      "statusLabel": "原生发布已入网",
+      "statusSource": "AG-066 与账号总表（2026-12-06）",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+    },
+    {
+      "key": "facebook",
+      "label": "Facebook",
+      "handle": "Mr.TOSWIM 主理人主页",
+      "url": "https://www.facebook.com/profile.php?id=61595471393549",
+      "route": "原生 Meta Business Suite / Facebook Reels；与 Instagram 分别保留回执。",
+      "owner": "AG · 海外平台发布中枢",
+      "seat": 4,
+      "cohort": "existing",
+      "layer": "video",
+      "status": "native_operational_reported",
+      "statusLabel": "原生发布已入网",
+      "statusSource": "AG-066 与账号总表（2026-12-06）",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+    },
+    {
+      "key": "x",
+      "label": "X",
+      "handle": "@TOSWIM_Founder",
+      "url": "https://x.com/TOSWIM_Founder",
+      "route": "原生 X Media Studio；发布与排期由 AG 海外发布中枢执行。",
+      "owner": "AG · 海外平台发布中枢",
+      "seat": 5,
+      "cohort": "existing",
+      "layer": "video",
+      "status": "native_operational_reported",
+      "statusLabel": "原生发布已入网",
+      "statusSource": "AG-066 与账号总表（2026-12-06）",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+    },
+    {
+      "key": "pinterest",
+      "label": "Pinterest",
+      "handle": "@toswim_founder",
+      "url": "https://www.pinterest.com/toswim_founder/",
+      "route": "原生 Pinterest；选帧、排期与公开原帖分别核验。",
+      "owner": "AG · 海外平台发布中枢",
+      "seat": 6,
+      "cohort": "existing",
+      "layer": "video",
+      "status": "native_operational_reported",
+      "statusLabel": "原生发布已入网",
+      "statusSource": "AG-066 与账号总表（2026-12-06）",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+    },
+    {
+      "key": "reddit",
+      "label": "Reddit",
+      "handle": "u/TOSWIM_Founder",
+      "url": "https://www.reddit.com/user/TOSWIM_Founder/",
+      "route": "AG 负责主理人个人主页视频与既有队列；CG 负责社区深度互动和运营策略。",
+      "owner": "AG 主页视频 / CG 社区深度运营",
+      "status": "restored_reported",
+      "statusLabel": "AG 已核实解封恢复",
+      "confirmedOn": "2026-11-22",
+      "statusSource": "AG-064（2026-12-05 12:49）及 AG-066",
+      "metrics": {
+        "posts": null,
+        "comments": null,
+        "karma": null,
+        "substantiveReplies": null
+      },
+      "metricsAsOf": null,
+      "seat": 7,
+      "cohort": "existing",
+      "layer": "video",
+      "evidenceDate": "2026-12-05",
+      "evidenceType": "AG 实测交接",
+      "statusNote": "413 已发通；后续队列由 AG 统管，本站不把计划到点转为已发。",
+      "proofs": [
+        {
+          "url": "https://www.reddit.com/r/u_TOSWIM_Founder/comments/1yd8zwn/deep_skin_bold_black_good_puppies_dark_thorn/",
+          "workId": "413",
+          "reportedPublishedAt": "2026-12-05 12:48 +08:00",
+          "timePrecision": "minute",
+          "source": "AG-064"
+        }
+      ]
+    },
+    {
+      "seat": 8,
+      "key": "threads",
+      "label": "Threads",
+      "handle": "@toswim_founder",
+      "url": "https://www.threads.com/@toswim_founder",
+      "cohort": "expansion",
+      "layer": "video",
+      "enrolled": true,
+      "status": "enrolled_cold_start",
+      "statusLabel": "已入网 · 0 帖静置",
+      "acceptance": "直绑现有 Instagram；泳镜侠头像、显示名、品牌作品站外链已公开生效。",
+      "nextStep": "补充一句英文个性签名；新号静置后按口令接入。",
+      "owner": "AG 扩编统筹 / 各平台运营分工",
+      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusSource": "AG-066 与账号总表",
+      "publishedPosts": 0,
+      "postCountBasis": "AG-066 新增六席冷启动基线",
+      "postCountAsOf": "2026-12-06",
+      "metricsAsOf": null,
+      "metrics": {
+        "views": null,
+        "followers": null,
+        "engagement": null
+      },
+      "role": {
+        "role": "及时观点与短内容交流",
+        "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+        "focus": "主理人短观察、话题讨论与适合社区的作品说明。",
+        "adapt": "沿用品牌身份，围绕具体话题组织短文；外链用途按实际需求核对。",
+        "signal": "回复质量、原生可见浏览与主页访问；未采集值留空。"
+      }
+    },
+    {
+      "seat": 9,
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "handle": "游东仰",
+      "url": "https://www.linkedin.com/in/%E4%B8%9C%E4%BB%B0-%E6%B8%B8-0376b0454/",
+      "cohort": "expansion",
+      "layer": "video",
+      "enrolled": true,
+      "status": "identity_review_pending",
+      "statusLabel": "实名审核中 · 0 帖",
+      "acceptance": "账号已建立并提交官方身份认证；英文 About 已写入。",
+      "nextStep": "等待审核通过，再完善头像、横幅、Headline、英文短链和公司页。",
+      "owner": "AG 扩编统筹 / 各平台运营分工",
+      "route": "实名审核中，等待官方审核结果；审核期间不进行自动化操作。",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusSource": "AG-066 与账号总表",
+      "publishedPosts": 0,
+      "postCountBasis": "AG-066 新增六席冷启动基线",
+      "postCountAsOf": "2026-12-06",
+      "metricsAsOf": null,
+      "metrics": {
+        "views": null,
+        "followers": null,
+        "engagement": null
+      },
+      "role": {
+        "role": "专业身份与商业交流",
+        "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+        "focus": "以有依据的产品、品牌与经营观察建立专业表达。",
+        "adapt": "实名审核期间零自动化触碰；计划短链与公司页不能写成已开通。",
+        "signal": "有效专业对话与原生可见内容表现；不预填业务转化。"
+      }
+    },
+    {
+      "seat": 10,
+      "key": "substack",
+      "label": "Substack",
+      "handle": "@toswimfounder",
+      "url": "https://toswim.substack.com/",
+      "cohort": "expansion",
+      "layer": "newsletter",
+      "enrolled": true,
+      "status": "enrolled_cold_start",
+      "statusLabel": "专栏已开通 · 0 帖静置",
+      "acceptance": "品牌专栏、泳镜侠头像与方形徽标、英文设置、简介及七项社媒互链已生效。",
+      "nextStep": "准备首篇长文与订阅承接；全网统一留资收口仍为后续规划。",
+      "owner": "AG 扩编统筹 / 各平台运营分工",
+      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusSource": "AG-066 与账号总表",
+      "publishedPosts": 0,
+      "postCountBasis": "AG-066 新增六席冷启动基线",
+      "postCountAsOf": "2026-12-06",
+      "metricsAsOf": null,
+      "metrics": {
+        "views": null,
+        "followers": null,
+        "engagement": null
+      },
+      "role": {
+        "role": "长文、邮件订阅与深度信源",
+        "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+        "focus": "以主理人长文沉淀产品判断、品牌经验与可引用内容。",
+        "adapt": "专栏为主入口，个人主页作身份入口；订阅与留资按实际上线状态登记。",
+        "signal": "文章阅读、已取得的订阅指标与读者回复，记录各自观察日期。"
+      },
+      "secondaryUrl": "https://substack.com/@toswimfounder"
+    },
+    {
+      "seat": 11,
+      "key": "strava",
+      "label": "Strava",
+      "handle": "dongyang_you",
+      "url": "https://www.strava.com/athletes/dongyang_you",
+      "cohort": "expansion",
+      "layer": "community",
+      "enrolled": true,
+      "status": "enrolled_cold_start",
+      "statusLabel": "已入网 · 0 帖静置",
+      "acceptance": "标准泳镜侠头像、英文水运动简介与官网链接已在公开页生效。",
+      "nextStep": "筹备 TOSWIM Water Club 与挑战赛，尚未登记为已开通。",
+      "owner": "AG 扩编统筹 / 各平台运营分工",
+      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusSource": "AG-066 与账号总表",
+      "publishedPosts": 0,
+      "postCountBasis": "AG-066 新增六席冷启动基线",
+      "postCountAsOf": "2026-12-06",
+      "metricsAsOf": null,
+      "metrics": {
+        "views": null,
+        "followers": null,
+        "engagement": null
+      },
+      "role": {
+        "role": "游泳与铁三的垂类社区",
+        "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+        "focus": "围绕真实运动活动与水运动社群逐步建立联系。",
+        "adapt": "活动、俱乐部和挑战赛分别验证；不以规划代替已建成成果。",
+        "signal": "真实活动与社群反馈；未取得的成员、活动和互动指标留空。"
+      }
+    },
+    {
+      "seat": 12,
+      "key": "quora",
+      "label": "Quora",
+      "handle": "Dongyang-You",
+      "url": "https://www.quora.com/profile/Dongyang-You",
+      "cohort": "expansion",
+      "layer": "community",
+      "enrolled": true,
+      "status": "enrolled_cold_start",
+      "statusLabel": "已入网 · 0 帖静置",
+      "acceptance": "账号已绑定，标准泳镜侠头像已生效。",
+      "nextStep": "补充头衔与简介；按选题轻量复用有依据的英文精答。",
+      "owner": "AG 扩编统筹 / 各平台运营分工",
+      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusSource": "AG-066 与账号总表",
+      "publishedPosts": 0,
+      "postCountBasis": "AG-066 新增六席冷启动基线",
+      "postCountAsOf": "2026-12-06",
+      "metricsAsOf": null,
+      "metrics": {
+        "views": null,
+        "followers": null,
+        "engagement": null
+      },
+      "role": {
+        "role": "轻量英文问答与搜索辅助",
+        "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+        "focus": "围绕适合主理人经验的具体问题，提供准确、可读的回答。",
+        "adapt": "轻量运营，不占主力视频排期；英译内容保留原事实与适用边界。",
+        "signal": "回答阅读、有效追问与可引用内容；不预先宣称搜索效果。"
+      }
+    },
+    {
+      "seat": 13,
+      "key": "snapchat",
+      "label": "Snapchat",
+      "handle": "mr.toswim",
+      "url": "https://www.snapchat.com/add/mr.toswim",
+      "cohort": "expansion",
+      "layer": "video",
+      "enrolled": true,
+      "status": "enrolled_cold_start",
+      "statusLabel": "公众号已开通 · 0 帖静置",
+      "acceptance": "Public Profile 已免费开通；头像、显示名、英文简介与品牌外链生效，电脑端发布入口已解锁。",
+      "nextStep": "静置期后按口令测试适配作品；已解锁入口不等于已发片。",
+      "owner": "AG 扩编统筹 / 各平台运营分工",
+      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+      "evidenceDate": "2026-12-06",
+      "evidenceType": "AG 实测交接",
+      "statusSource": "AG-066 与账号总表",
+      "publishedPosts": 0,
+      "postCountBasis": "AG-066 新增六席冷启动基线",
+      "postCountAsOf": "2026-12-06",
+      "metricsAsOf": null,
+      "metrics": {
+        "views": null,
+        "followers": null,
+        "engagement": null
+      },
+      "role": {
+        "role": "面向年轻读者的竖屏创意",
+        "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+        "focus": "用适合平台节奏的作品逐步测试 Spotlight 表达。",
+        "adapt": "保留品牌身份和作品来源，首次发布后单独核验链接与原生状态。",
+        "signal": "原生可见观看、分享与订阅等指标；首帖前保留未知。"
+      }
+    }
+  ],
+  "reserved": [
+    {
+      "seat": 14,
+      "key": "whatsapp",
+      "label": "WhatsApp Business & Channel",
+      "enrolled": false,
+      "url": null,
+      "status": "reserved_plan_a",
+      "statusLabel": "方案 A 预留 · 未开通",
+      "evidenceDate": "2026-12-06",
+      "plan": "待正规海外实体卡（+1 美国或 +852 香港，非虚拟号），按已确认方案养号 3–7 天后再绑定现有 Meta Business Suite 并开通频道。",
+      "restriction": "不使用 +86 新号强绑现有商业套件。",
+      "source": "AG-066 / 主理人方案 A"
+    }
+  ],
+  "layers": [
+    {
+      "name": "视频公域主力",
+      "plannedSeats": 10,
+      "activeOriginalSeats": 7,
+      "expansionSeats": 3,
+      "description": "原7席持续原生发布；Threads、LinkedIn、Snapchat 为新增候选，静置或审核通过并获口令后逐步并入。"
+    },
+    {
+      "name": "长文与邮件订阅",
+      "seats": 1,
+      "description": "Substack 专栏已开通；邮件订阅与深度信源为内容建设方向。"
+    },
+    {
+      "name": "垂类社区与问答",
+      "seats": 2,
+      "reservedSeats": 1,
+      "description": "Strava 建立水运动社群，Quora 轻量问答；WhatsApp 方案 A 单列预留。"
+    }
+  ],
+  "history": [
+    {
+      "schemaVersion": "1.0",
+      "updatedOn": "2026-11-22",
+      "title": "主理人泳镜侠 · 海外七平台运营规划",
+      "videoPlatforms": [
+        "x",
+        "instagram",
+        "facebook",
+        "youtube",
+        "pinterest",
+        "tiktok"
+      ],
+      "communityPlatforms": [
+        "reddit"
+      ],
+      "accounts": [
+        {
+          "key": "x",
+          "label": "X",
+          "handle": "@TOSWIM_Founder",
+          "url": "https://x.com/TOSWIM_Founder",
+          "route": "视频发布由 AG 海外平台发布中枢负责。已登记路径：原生 Media Studio 排期；原帖核验后记为已发布",
+          "owner": "AG · 海外平台发布中枢"
+        },
+        {
+          "key": "instagram",
+          "label": "Instagram",
+          "handle": "@toswim_founder",
+          "url": "https://www.instagram.com/toswim_founder/",
+          "route": "视频发布由 AG 海外平台发布中枢负责。已登记路径：Metricool 排期；Instagram 原帖独立核验",
+          "owner": "AG · 海外平台发布中枢"
+        },
+        {
+          "key": "facebook",
+          "label": "Facebook",
+          "handle": "Mr.TOSWIM 主理人主页",
+          "url": "https://www.facebook.com/profile.php?id=61595471393549",
+          "route": "视频发布由 AG 海外平台发布中枢负责。已登记路径：Metricool 排期；Facebook Reel 独立核验",
+          "owner": "AG · 海外平台发布中枢"
+        },
+        {
+          "key": "youtube",
+          "label": "YouTube",
+          "handle": "@TOSWIM_Founder",
+          "url": "https://www.youtube.com/@TOSWIM_Founder",
+          "route": "视频发布由 AG 海外平台发布中枢负责。已登记路径：Metricool 排期；YouTube Shorts 原帖独立核验",
+          "owner": "AG · 海外平台发布中枢"
+        },
+        {
+          "key": "pinterest",
+          "label": "Pinterest",
+          "handle": "@toswim_founder",
+          "url": "https://www.pinterest.com/toswim_founder/",
+          "route": "视频发布由 AG 海外平台发布中枢负责。已登记路径：Metricool 排期；视频 Pin 原帖独立核验",
+          "owner": "AG · 海外平台发布中枢"
+        },
+        {
+          "key": "tiktok",
+          "label": "TikTok",
+          "handle": "@toswim_founder",
+          "url": "https://www.tiktok.com/@toswim_founder",
+          "route": "视频发布由 AG 海外平台发布中枢负责。已登记路径：原生 TikTok Studio 排期并保存3:4同作封面；原帖到点独立核验",
+          "owner": "AG · 海外平台发布中枢"
+        },
+        {
+          "key": "reddit",
+          "label": "Reddit",
+          "handle": "u/TOSWIM_Founder",
+          "url": "https://www.reddit.com/user/TOSWIM_Founder/",
+          "route": "Reddit 专属运营对话负责选题、稿件与复盘；公开提交沿用账号既有规则。",
+          "owner": "CG · Reddit 专属运营对话",
+          "status": "owner_confirmed_operational",
+          "statusLabel": "可正常运营",
+          "confirmedOn": "2026-11-22",
+          "statusSource": "主理人于2026年11月22日在本站管理对话确认",
+          "metrics": {
+            "posts": null,
+            "comments": null,
+            "karma": null,
+            "substantiveReplies": null
+          },
+          "metricsAsOf": null
+        }
+      ],
+      "notes": [
+        "七平台运营矩阵包括六个视频发布平台与 Reddit 社区运营。",
+        "六平台视频排期、原帖与指标保留原始证据时间；Reddit 按帖子、评论和社区反馈独立记录。",
+        "新增 Reddit 不将历史六平台目标扩算为七平台，不自动生成 Reddit 视频队列。"
+      ]
+    }
+  ],
+  "notes": [
+    "13席已入网含LinkedIn实名审核中，不等于13席全部可发布。",
+    "新6席0帖为AG-066交接基线，帖子计数时间为2026-12-06；本站不把静置期自动倒计时为放行。",
+    "原7席各自历史证据和日期保留；现存11月视频周表仍按原6平台分母展示。",
+    "WhatsApp没有真实公开URL，不能计入已入网13席。",
+    "Metricool于2026-12-03退役；旧服务商指标作为带日期的历史记录保留。"
+  ]
+}
