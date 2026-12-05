@@ -1,13 +1,291 @@
 {
   "schemaVersion": "1.0",
-  "contentVersion": "2026.11.02.2",
-  "generatedAt": "2026-11-02T15:11:26.014975Z",
+  "contentVersion": "2026.12.06.1",
+  "generatedAt": "2026-12-05T20:33:02.467785Z",
   "timezone": "Asia/Shanghai",
+  "currentOperations": {
+    "asOf": "2026-12-06",
+    "evidenceDate": "2026-12-04",
+    "workId": "447",
+    "sourceLabel": "国内发布台账和平台回执（作品 447，12 月 4 日）",
+    "standardPlatforms": [
+      {
+        "key": "xhs",
+        "label": "小红书",
+        "count": 537,
+        "unit": "篇",
+        "profileName": "TOSWIM主理人泳镜侠",
+        "evidence": "笔记管理的「全部」显示 537 篇，已在列表识别到本期新稿。"
+      },
+      {
+        "key": "dy",
+        "label": "抖音",
+        "count": 446,
+        "unit": "条",
+        "profileName": "TOSWIM主理人泳镜侠",
+        "evidence": "收到发布成功回执。作品管理当次显示 446 条，列表首屏尚未识别到本期新稿。"
+      },
+      {
+        "key": "ks",
+        "label": "快手",
+        "count": 213,
+        "unit": "个",
+        "profileName": "TOSWIM主理人泳镜侠",
+        "evidence": "作品管理按 365 天筛选，全部作品从 212 增至 213，含不同审核状态。"
+      },
+      {
+        "key": "bili",
+        "label": "哔哩哔哩（B站）",
+        "count": 162,
+        "unit": "稿",
+        "profileName": "TOSWIM",
+        "profileUrl": "https://space.bilibili.com/394526836",
+        "workUrl": "https://www.bilibili.com/video/BV1x7kHzbEL5/",
+        "workLinkLabel": "查看 447 稿件",
+        "evidence": "稿件数从 161 增至 162，已取得本期稿件号；首次回读时处于审核中。"
+      },
+      {
+        "key": "sph",
+        "label": "微信视频号",
+        "count": 443,
+        "unit": "条",
+        "profileName": "TOSWIM主理人泳镜侠",
+        "evidence": "最终交接复核仅有一条本期新稿，作品数从 442 增至 443。"
+      },
+      {
+        "key": "dt",
+        "label": "淘宝点淘",
+        "count": 2703,
+        "unit": "条",
+        "evidence": "作品列表从 2,702 增至 2,703，本期内容已入列，首次回读时处于审核中。"
+      },
+      {
+        "key": "gg",
+        "label": "淘宝逛逛",
+        "count": 25089,
+        "unit": "条",
+        "evidence": "逛逛作品列表从 25,088 增至 25,089，并取得本期内容编号。此数单独计入逛逛。"
+      },
+      {
+        "key": "jd",
+        "label": "京东逛视频",
+        "count": null,
+        "unit": "",
+        "profileName": "TOSWIM拓胜京东自营旗舰店",
+        "evidence": "作品标题和新稿编号已核对，首次回读时处于审核中。回执未提供账号作品总数。"
+      },
+      {
+        "key": "zhihu",
+        "label": "知乎",
+        "count": 240,
+        "unit": "条",
+        "profileName": "TOSWIM泳镜侠",
+        "profileUrl": "https://www.zhihu.com/people/toswim",
+        "workUrl": "https://www.zhihu.com/pin/2112138172553601795",
+        "workLinkLabel": "查看 447 原帖",
+        "evidence": "视频列表从 239 增至 240，已取得本期原帖。"
+      },
+      {
+        "key": "weibo",
+        "label": "微博",
+        "count": null,
+        "unit": "",
+        "profileName": "TOSWIM主理人泳镜侠",
+        "profileUrl": "https://weibo.com/u/6157038217",
+        "workUrl": "https://weibo.com/6157038217/Rumm1j9NB",
+        "workLinkLabel": "查看 447 原帖",
+        "evidence": "已取得本期公开博文。查询前后都返回 25 条，接口可回退为首页条数，账号累计量待核。"
+      },
+      {
+        "key": "qq",
+        "label": "腾讯频道（QQ 品牌频道）",
+        "count": null,
+        "unit": "",
+        "profileName": "TOSWIM主理人泳镜侠",
+        "profileUrl": "https://pd.qq.com/g/pd99374711",
+        "workUrl": "https://pd.qq.com/g/pd99374711/post/B_622d126b113903001441152191258602090X60?subc=746052336",
+        "workLinkLabel": "查看 447 频道帖",
+        "evidence": "已读回本期公开帖子。频道页面只返回部分可见帖子，账号累计量待核。"
+      },
+      {
+        "key": "tt",
+        "label": "今日头条",
+        "count": 24,
+        "unit": "条",
+        "profileUrl": "https://www.toutiao.com/c/user/3463917463154362/",
+        "evidence": "发布前后视频数从 23 增至 24。此处只统计视频稿。"
+      },
+      {
+        "key": "bjh",
+        "label": "百度百家号",
+        "count": 16,
+        "unit": "篇",
+        "profileName": "TOSWIM主理人泳镜侠",
+        "evidence": "视频列表从 15 增至 16，已取得稿件编号。首次回执记录为草稿状态，公开状态待复核。"
+      },
+      {
+        "key": "qqom",
+        "label": "企鹅号",
+        "count": null,
+        "unit": "",
+        "distributionTargets": [
+          "腾讯视频",
+          "QQ浏览器",
+          "腾讯新闻",
+          "腾讯体育",
+          "腾讯微视"
+        ],
+        "evidence": "12 月 4 日作品 445 的列表基数为 10。作品 446、447 分别排入 12 月 5 日 09:00、09:05 的定时队列，到点后的公开回执待核。"
+      },
+      {
+        "key": "sohu",
+        "label": "搜狐视频关注流",
+        "count": 13,
+        "unit": "条",
+        "profileName": "TOSWIM主理人泳镜侠",
+        "evidence": "作品管理从 12 增至 13，回读时 12 条已发布、1 条发布中。"
+      }
+    ],
+    "otherChannels": [
+      {
+        "key": "zfb",
+        "label": "支付宝生活号个人号",
+        "status": "独立试跑",
+        "note": "3 支试发作品均受限推荐，后续仅试跑纯知识内容。"
+      },
+      {
+        "key": "dayu",
+        "label": "大鱼号",
+        "status": "入驻审核中",
+        "note": "等待入驻及实名审核结果。"
+      },
+      {
+        "key": "wy",
+        "label": "网易号",
+        "status": "账号审核中",
+        "note": "账号资料仍在审核，发布额度尚未开放。"
+      },
+      {
+        "key": "pdd",
+        "label": "拼多多多多视频",
+        "status": "预留",
+        "note": "取得经销商店铺账号后再接入。"
+      }
+    ],
+    "geoPlatforms": [
+      "知乎专栏",
+      "今日头条图文",
+      "微信公众号",
+      "什么值得买",
+      "百度百家号图文"
+    ],
+    "collections": [
+      "泳镜侠好物推荐",
+      "TOSWIM品牌故事",
+      "冲浪与水生活",
+      "泳装与水科学",
+      "六字母美术馆",
+      "脑洞科学实验",
+      "成语神话新解",
+      "节气星座生肖",
+      "泳镜侠和TA的朋友们"
+    ],
+    "collectionDetails": [
+      {
+        "key": "C1",
+        "name": "泳镜侠好物推荐",
+        "brief": "男装、女装、童装与竞训装备的实穿展示。",
+        "url": "https://www.xiaohongshu.com/collection/item/6a151ee110b4000000000001"
+      },
+      {
+        "key": "C2",
+        "name": "TOSWIM品牌故事",
+        "brief": "品牌起源、研发幕后、新品测款与泳装共创。",
+        "url": "https://www.xiaohongshu.com/collection/item/697214f70097000000000001"
+      },
+      {
+        "key": "C3",
+        "name": "冲浪与水生活",
+        "brief": "室内冲浪、滑雪、自由潜与高台跳水的亲历记录。",
+        "url": "https://www.xiaohongshu.com/collection/item/68a20012013a000000000001"
+      },
+      {
+        "key": "C4",
+        "name": "泳装与水科学",
+        "brief": "泳装装备的发展史、泳姿知识和泳馆规则。",
+        "url": "https://www.xiaohongshu.com/collection/item/68a293f00142000000000001"
+      },
+      {
+        "key": "C5",
+        "name": "六字母美术馆",
+        "brief": "用水、光、声音与几何重新演绎 TOSWIM 六个字母。",
+        "url": "https://www.xiaohongshu.com/collection/item/6b11da711888000000000001"
+      },
+      {
+        "key": "C6",
+        "name": "脑洞科学实验",
+        "brief": "视觉错觉、心理效应与经济学直觉的小实验。",
+        "url": "https://www.xiaohongshu.com/collection/item/6b11da760b95000000000001"
+      },
+      {
+        "key": "C7",
+        "name": "成语神话新解",
+        "brief": "以影像重讲成语、水的典故、东方神话与建筑奇迹。",
+        "url": "https://www.xiaohongshu.com/collection/item/6b11da7c1888000000000001"
+      },
+      {
+        "key": "C8",
+        "name": "节气星座生肖",
+        "brief": "围绕二十四节气、十二星座和十二生肖的设计作品。",
+        "url": "https://www.xiaohongshu.com/collection/item/6b11da811888000000000001"
+      },
+      {
+        "key": "C9",
+        "name": "泳镜侠和TA的朋友们",
+        "brief": "泳池人物伙伴与虎鲸、大熊猫等动物角色的故事。",
+        "url": "https://www.xiaohongshu.com/collection/item/696a714700b8000000000001"
+      }
+    ],
+    "collectionNote": "12 月 6 日已逐一核对九个小红书公开合集。「冲浪」现名「冲浪与水生活」，「游泳」现名「泳装与水科学」。旧笔记的归档进度按篇另计。",
+    "batch": {
+      "title": "447《双镜穿越 · 男装全系高定大秀十四期》",
+      "summary": "男装系列共覆盖 50 款成人男装。前期覆盖 31 款，收官六期（442 至 447）覆盖余下 19 款。六期各有 15 个平台的提交或定时记录，共 90 平台次。",
+      "platformNote": "447 在 14 个平台即时提交，企鹅号排入 12 月 5 日 09:05 的定时队列。15/15 统计这部作品的渠道交接覆盖，审核与公开状态详见各平台回执。",
+      "closedWorks": [
+        "418",
+        "419",
+        "423",
+        "424",
+        "436",
+        "438",
+        "442",
+        "443",
+        "444",
+        "445",
+        "446",
+        "447"
+      ]
+    },
+    "restrictions": [
+      {
+        "workId": "414",
+        "title": "双镜穿越 · 童装新款大秀",
+        "rule": "12 月 2 日已从国内公域下架。禁止国内重发及海外发布，排除于待发与在架作品。"
+      },
+      {
+        "workId": "428",
+        "title": "双城记 · 上篇：两场世锦赛，两种江湖",
+        "rule": "12 月 2 日已从国内公域下架。禁止国内重发及海外发布，排除于待发与在架作品。"
+      }
+    ]
+  },
   "snapshot": {
     "asOf": "2026-11-01T01:50:00+08:00",
-    "operatingDate": "2026-11-02",
-    "batchLabel": "近期重点批次 (242–299)",
-    "totalBaselineWorks": 4305,
+    "operatingDate": "2026-11-01",
+    "batchLabel": "10月29日至11月1日历史样本",
+    "totalBaselineWorks": 4287,
+    "workPlatformCount": 6,
+    "jdVerifiedBatches": 18,
     "platformCount": 7,
     "collectionCount": 7,
     "latestWorkId": "299",
@@ -109,12 +387,56 @@
       "collectionSupport": "自营旗舰店内容频道与核心单品SKU挂载"
     }
   ],
+  "plannedChannels": [
+    {
+      "key": "qq",
+      "label": "QQ 品牌频道",
+      "effectiveFrom": "2026-11-23",
+      "statusLabel": "品牌频道已开通",
+      "profileName": "TOSWIM主理人泳镜侠",
+      "profileUrl": "https://pd.qq.com/g/pd99374711",
+      "entry": "腾讯频道 · 公开推荐",
+      "entryUrl": "https://pd.qq.com/",
+      "nextStep": "核验品牌视频发帖权限，再用非好友、未加入频道的账号从 QQ 推荐或搜索找到作品，记录发现路径和可取得的来源曝光数据。",
+      "paidOption": "QQ 空间好友动态信息流广告",
+      "paidNote": "付费推广备选。执行前核对广告主资质、可选版位和预算，广告曝光单独统计。",
+      "paidSourceUrl": "https://tencentads.com/Faqlist/Detail/391"
+    },
+    {
+      "key": "zhihu",
+      "label": "知乎",
+      "effectiveFrom": "2026-11-23",
+      "statusLabel": "账号主页已核验",
+      "profileName": "TOSWIM",
+      "profileUrl": "https://www.zhihu.com/people/toswim",
+      "entry": "公开问题下的回答、文章与视频",
+      "entryUrl": "https://www.zhihu.com/knowledge-plan/manual",
+      "nextStep": "优先准备“游泳时泳镜为什么起雾”的实测回答，可配短视频。核验账号权限与非关注者搜索入口，再看搜索和推荐带来的阅读。",
+      "paidOption": "知乎效果推广",
+      "paidNote": "在营销后台核对原生内容或搜索广告的可选资源，按账号资质和预算单独评估。",
+      "paidSourceUrl": "https://xg.zhihu.com/"
+    },
+    {
+      "key": "weibo",
+      "label": "微博",
+      "effectiveFrom": "2026-11-23",
+      "statusLabel": "账号主页已核验",
+      "profileName": "TOSWIM主理人泳镜侠",
+      "profileUrl": "https://weibo.com/u/6157038217",
+      "entry": "公开视频博文、话题页与关键词搜索",
+      "entryUrl": "https://m.s.weibo.com/topic/hottip",
+      "nextStep": "选用已过审的游泳装备短片，准备公开博文和相关话题；核验非粉丝能否从话题或搜索找到原帖，记录曝光和有效播放。",
+      "paidOption": "博文头条",
+      "paidNote": "可评估向非粉丝推广单条博文。具体受众和费用以投放设置及审核结果为准，广告曝光与视频播放分别记录。",
+      "paidSourceUrl": "https://kefu.weibo.com/faqdetail?id=20688"
+    }
+  ],
   "collections": [
     {
       "id": "COL-01",
       "name": "品牌与六字母创意",
       "scope": "以 T·O·S·W·I·M 六个官方定制斜切字母与高定超模演绎为核心创作的视觉艺术大片",
-      "examples": "299 雪蝶云影·水墨雪蝶、275 雪蝶云影、274 霜白墨浪、273 薄荷黑天鹅、272 甜酷紫罗兰、271 冰雪黑精灵、270 黑珍珠千金、263 黑模选秀",
+      "examples": "299 雪蝶云影·水墨雪蝶、275 雪蝶云影、274 霜白墨浪、273 薄荷黑天鹅、272 甜酷双丸子头、271 冰雪黑精灵、270 法式千金、263 黑模选秀",
       "platforms": "B站合集 / 抖音合集 / 视频号合集 / 小红书专辑",
       "priority": "P0 门面置顶"
     },
@@ -189,7 +511,7 @@
       "badge": "提升消费者检索效率",
       "badgeType": "good",
       "title": "按七大主题合集标准化归档，3秒直达目标内容",
-      "summary": "把散落在时间线里的 4,280+ 条视频按主题装进对应平台合集，实现「看一集连播一整套」。",
+      "summary": "按主题整理各平台已发布的内容，同一平台内的系列可以连续浏览。",
       "rules": [
         "B站（84稿，Lv2已解锁）：按7大主题建立官方视频合集，设置空間置顶代表作（如237、242、299）。",
         "抖音（394条）与视频号（421条）：将同系列视频（六字母创意、泳衣黑科技、心理学/大脑系列）批量归入创作者合集，开启自动连播。",
@@ -209,7 +531,7 @@
         "商品上架（挂车）：针对京东逛视频（过审后补挂自营SKU）、淘宝点淘、抖音橱窗、小红书店铺及视频号小店，按主理人指令定向挂载泳镜、泳帽与高定泳衣商品链接。",
         "话题动态维护：统一校验并增补 #TOSWIM #拓胜 #游泳装备 #高定泳衣 等高热话题胶囊，确保 @TOSWIM官方旗舰店 蓝字生效。",
         "标题与文案改稿：根据完播与搜索词反馈，优化已有视频的前15字黄金钩子标题、补充置顶评论区购买指引及勘误修订。",
-        "多封面与声明巡检：核查既有重点视频是否已补齐双封面（抖音3:4+4:3、B站4:3+16:9）及「内容无需标注」合规声明。"
+        "多封面与声明巡检：核查既有重点视频是否已补齐双封面（抖音3:4+4:3、B站4:3+16:9），并按实际素材来源及平台要求核对声明。"
       ],
       "cadence": "随主理人指令即时响应执行 + 自动化巡检预案"
     }
@@ -576,30 +898,56 @@
       }
     }
   ],
+  "ledgerHighlights": [
+    {
+      "workId": "348",
+      "title": "看台浅笑",
+      "asOf": "2026-11-19T22:42:00+08:00",
+      "status": "点淘审核未通过",
+      "detail": "七个平台均已有提交记录。点淘机审提示与已有作品相似，待主理人决定如何处理。",
+      "source": "国内发布台账 · 11月19日 22:42"
+    },
+    {
+      "workId": "352",
+      "title": "天生泳者",
+      "asOf": "2026-11-19T20:49:00+08:00",
+      "status": "五个平台核验上线",
+      "detail": "小红书、抖音、快手、B站和视频号已有上线记录。点淘和京东补发成功，当时处于审核中。",
+      "source": "国内发布台账 · 11月19日 20:49"
+    },
+    {
+      "workId": "331",
+      "title": "水写山海",
+      "asOf": "2026-11-19T19:18:00+08:00",
+      "status": "七个平台已提交",
+      "detail": "七个平台分别取得计数变化或稿件编号。记录显示提交时处于审核阶段，后续公开状态以平台回执为准。",
+      "source": "国内发布台账 · 11月19日 19:18"
+    }
+  ],
   "mirrors": [
     {
       "id": "miaoda",
-      "name": "第 1 端 · 飞书妙搭 (Feishu Miaoda)",
-      "role": "飞书生态内原生秒开 · 手机与电脑飞书免密直连",
-      "status": "已上线",
+      "name": "飞书妙搭",
+      "role": "企业工作台",
+      "status": "需登录",
       "url": "https://toswim2012.feishu.cn/page/K4LUmqWHMdDx2vaInxOcEiiXnFf",
-      "note": "需登录飞书（toswim2012 企业账号）后访问 · 国内站 AppID: app_17h57njyma1 · 海外站飞书镜像: https://toswim2012.feishu.cn/page/Rm3XmKq7zde0FlamQaCc42QUnWe"
+      "note": "使用企业飞书账号打开国内规划站。"
     },
     {
       "id": "github",
-      "name": "第 2 端 · GitHub Pages (TOSWIM官方库)",
-      "role": "全球极速 CDN · Git 版本历史回溯 · 零厂商锁定",
-      "status": "已上线",
+      "name": "GitHub Pages",
+      "role": "网页镜像",
+      "status": "镜像入口",
       "url": "https://toswim.github.io/domestic/",
-      "note": "国内站 toswim.github.io/domestic/ · 海外站 toswim.github.io/overseas/ · 入口页 toswim.github.io"
+      "note": "公开访问。镜像的内容版本以该页标注为准。"
     },
     {
       "id": "cg-site",
-      "name": "第 3 端 · CG 原生站点 (.chatgpt.site)",
-      "role": "与海外六平台站点同域名家族 · 支持 CG 原生工具链直接更新",
-      "status": "已上线",
+      "name": "ChatGPT Sites",
+      "role": "国内规划站",
+      "status": "站点入口",
       "url": "https://toswim-domestic-operations.mr-toswim.chatgpt.site",
-      "note": "公开访问；由 CG 原生 Sites 工具发布，使用与妙搭、GitHub 共用的源码"
+      "note": "YYCG 根据主理人或交接信箱的明确请求维护本入口。"
     }
   ],
   "updates": [
@@ -620,6 +968,30 @@
       "date": "2026-11-02",
       "title": "平台入口与原帖链接复核",
       "detail": "8条B站稿件的公开页面与官方接口已核对作者及主题；点淘入口改为需登录的光合创作后台。平台后台不作为作品原帖链接，来源说明不再以编号区间概括全部已发。首页代表作链接与242封面对应，运营基数仍按原快照日期读取。"
+    },
+    {
+      "version": "2026.11.20.1",
+      "date": "2026-11-20",
+      "title": "更新国内运营分工与台账摘录",
+      "detail": "按11月15日分工标明国内发布负责人，补充11月19日三条台账记录。六个平台的历史作品量与京东按批次核验的记录分列展示。"
+    },
+    {
+      "version": "2026.11.23.1",
+      "date": "2026-11-23",
+      "title": "国内新增 QQ、知乎、微博三项运营计划",
+      "detail": "自 11 月 23 日起，国内规划覆盖十个平台。本周先核验三个新增渠道的品牌账号权限与公域发现路径，付费推广另行评估。"
+    },
+    {
+      "version": "2026.11.23.2",
+      "date": "2026-11-23",
+      "title": "国内运营名录扩为十个平台",
+      "detail": "QQ 品牌频道、知乎和微博正式纳入运营名录，并附账号主页。10 月 29 日至 11 月 1 日的历史作品样本覆盖当时的七个平台。"
+    },
+    {
+      "version": "2026.12.06.1",
+      "date": "2026-12-06",
+      "title": "更新国内十五个平台的发布记录及小红书九个合集",
+      "detail": "按作品 447 的平台回执记录可核对的基数，列出独立试跑、待审核及预留渠道，补充五个图文平台和两部下架作品。"
     }
   ]
 }

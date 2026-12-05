@@ -61,50 +61,114 @@ const names={verified:'已核验',scheduled:'排队中',due:'待复核',held:'�
 
 function renderSnapshot(){
  const s=DATA.snapshot, bc=s.batchCounts;
- $('#saved-snapshot').textContent=`保存快照（${s.operatingDate}）：国内 ${s.platformCount} 大平台累计在架总基数 ${s.totalBaselineWorks.toLocaleString('zh-CN')} 条/篇；最新批次 #${s.latestWorkId}《${s.latestWorkTitle}》已完成 7/7 全平台 +1 实锤核验。规划涵盖 3 大日常整理工作流与 ${s.collectionCount} 大标准化主题合集。`;
- $('#evidence-time').textContent=`台账核验：${fmt(s.asOf)} · 北京时间`;
+ const datedEvidence=fmt(s.asOf,{year:'numeric'});
+ $('#saved-snapshot').textContent=`截至 ${datedEvidence}，历史快照收录 ${s.workPlatformCount} 个平台的作品数量。相同作品发布到多个平台时按平台分别计数。京东按核验批次单列。`;
+ $('#evidence-time').textContent=`快照截至 ${datedEvidence}（北京时间）`;
  const banner=$('#freshness');
- banner.textContent=`里程碑与整理状态：${s.highlightNote} 所有清理、归档与挂车改稿均以唯一总台账（_发布中枢_交接.md）实锤记录为准。`;
+ banner.textContent=`快照备注 · ${s.highlightNote}`;
 
  const stats=[
-  ['七平台在架总基数',s.totalBaselineWorks.toLocaleString('zh-CN'),'条/篇','含点淘2724 · 小红书482 · 视频号421 · 抖音394','good-stat'],
-  ['近期批次实锤覆盖',bc.coverage,`/ ${bc.target}`,'重点批次 7 大平台 100% 核验闭环','good-stat'],
-  ['标准化主题合集',s.collectionCount,'个大类','覆盖六字母创意/黑科技/泳镜/心理/经济/大脑/测款',''],
-  ['视频整理核心工作流','3','大体系','定期清理 · 定期合集归档 · 日常挂车与改稿','']
+  ['六平台作品合计',s.totalBaselineWorks.toLocaleString('zh-CN'),'篇 / 条 / 稿','各平台分别计数，跨平台未去重','good-stat'],
+  ['京东核验批次',s.jdVerifiedBatches,'批','采用稿件或视频编号核验',''],
+  ['历史样本覆盖',bc.coverage,`/ ${bc.target}`,`${DATA.rows.length} 个作品在 ${s.platformCount} 个平台的台账记录`,'good-stat'],
+  ['归档主题',s.collectionCount,'类','按内容归入对应平台的主题合集','']
  ];
  $('#stats').innerHTML=stats.map(x=>`<article class="stat ${x[4]}"><span>${esc(x[0])}</span><strong>${esc(x[1])}<small>${esc(x[2])}</small></strong><p>${esc(x[3])}</p></article>`).join('');
 
- $('#baseline-grid').innerHTML=DATA.accounts.map(a=>`<div class="baseline-item"><div class="plat-label"><span>${esc(a.label)}</span><span class="tag good">在架</span></div><strong>${esc(a.baselineCount.toLocaleString('zh-CN'))} <small style="font-size:12px;font-weight:400;color:var(--muted)">${esc(a.unit)}</small></strong><span>${esc(a.latestDelta)}</span></div>`).join('');
+ $('#baseline-grid').innerHTML=DATA.accounts.map(a=>`<div class="baseline-item"><div class="plat-label"><span>${esc(a.label)}</span><span class="tag">${a.key==='jd'?'核验批次':'历史基数'}</span></div><strong>${esc(a.baselineCount.toLocaleString('zh-CN'))} <small style="font-size:12px;font-weight:400;color:var(--muted)">${esc(a.unit)}</small></strong><span>${esc(a.latestDelta)}</span></div>`).join('');
 
- $('#coverage-summary').textContent=`近期 ${DATA.rows.length} 个重点批次 × 7 平台 = ${bc.verified} 格全部完成实锤核验（+1 / BV号 / 内容ID）。`;
- const segments=[['verified',bc.verified,'已发布并核验'],['scheduled',bc.scheduled,'定时排队'],['due',bc.due,'待复核'],['held',bc.held,'暂缓'],['uncreated',bc.uncreated,'未建']];
+ $('#coverage-summary').textContent=`历史样本包含 ${DATA.rows.length} 个作品、${s.platformCount} 个平台，共 ${bc.verified} 条已核验记录。依据包括作品数变化、B站稿件号和内容编号。`;
+ const segments=[['verified',bc.verified,'台账已核验'],['scheduled',bc.scheduled,'定时排队'],['due',bc.due,'待复核'],['held',bc.held,'暂缓'],['uncreated',bc.uncreated,'未建']];
  $('#coverage-bar').innerHTML=segments.filter(x=>x[1]).map(x=>`<span class="${x[0]}" style="flex:${x[1]}" title="${x[2]} ${x[1]}" aria-label="${x[2]} ${x[1]}"></span>`).join('');
 
- $('#checkpoint-counts').innerHTML=`<span>国内在架总作品 <strong>${s.totalBaselineWorks.toLocaleString('zh-CN')}</strong> 条</span><span>视频号单条最高播放 <strong>20.9万+</strong> (#237)</span><span>京东自营粉丝基数 <strong>30.7万</strong></span><span>B站合集权限 <strong>Lv2 已解锁</strong></span>`;
+ $('#checkpoint-counts').textContent=`历史快照 · 六平台作品合计 ${s.totalBaselineWorks.toLocaleString('zh-CN')}，京东单列 ${s.jdVerifiedBatches} 个核验批次。`;
 }
 
-function selectPlatform(key){
- selectedPlatform=key;
- const a=DATA.accounts.find(x=>x.key===key), r=ROLES[key];
- $('#platform-tabs').querySelectorAll('button').forEach(b=>{
-  b.setAttribute('aria-selected',String(b.dataset.key===key));
-  b.tabIndex=b.dataset.key===key?0:-1;
- });
- $('#platform-panel').setAttribute('aria-labelledby','tab-'+key);
- const sample=DATA.rows[0]?.platforms[key];
- $('#platform-panel').innerHTML=`<div>
-  <div class="platform-name">${esc(a.label)} · ${esc(a.baselineCount.toLocaleString('zh-CN'))}${esc(a.unit)}</div>
-  <h3 class="platform-role">${esc(r.role)}</h3>
-  <a class="platform-account" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.handle)} ↗</a>
-  <p class="route">现行发布与核验路径 / ${esc(a.route)}<br>最新实锤增量 / ${esc(a.latestDelta)}<br>封面硬性标准 / ${esc(a.coverRule)}<br>合集归档载体 / ${esc(a.collectionSupport)}</p>
-  ${sample?.permalink?`<a class="platform-proof" href="${esc(sample.permalink)}" target="_blank" rel="noopener noreferrer">进入平台后台 / 查看最新核验入口 (${esc(sample.note)}) ↗</a>`:''}
- </div>
- <dl>
-  <div><dt>目标受众与心智定位</dt><dd>${esc(r.audience)}</dd></div>
-  <div><dt>核心内容职责</dt><dd>${esc(r.focus)}</dd></div>
-  <div><dt>合集归档与日常操作（挂车/话题/改稿）重点</dt><dd>${esc(r.adapt)}</dd></div>
-  <div><dt>评估信号与定期清理标准</dt><dd>${esc(r.signal)}</dd></div>
- </dl>`;
+function externalLink(url, label, className = '') {
+  if (!/^https:\/\//i.test(url || '')) return '';
+  return `<a class="${className}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
+}
+
+function recordedCount(platform) {
+  return Number.isFinite(platform.count) ? `${platform.count.toLocaleString('zh-CN')} ${platform.unit}` : '见回执';
+}
+
+function renderCurrentOperations() {
+  const ops = DATA.currentOperations;
+  $('#batch-title').textContent = ops.batch.title;
+  $('#batch-date').dateTime = ops.evidenceDate;
+  $('#batch-date').textContent = ops.evidenceDate;
+  $('#directory-date').dateTime = ops.asOf;
+  $('#directory-date').textContent = '运营口径 · ' + ops.asOf;
+  $('#batch-summary').textContent = ops.batch.summary;
+  $('#batch-platform-note').textContent = ops.batch.platformNote;
+  $('#closed-works').textContent = `已记入十五平台台账的作品号：${ops.batch.closedWorks.map(id => '#' + id).join('、')}。`;
+  $('#checkpoint-platforms').innerHTML = ops.standardPlatforms.map(platform => `<tr>
+    <th scope="row">${esc(platform.label)}</th><td>${esc(recordedCount(platform))}</td><td>${esc(platform.evidence)}</td>
+   </tr>`).join('');
+  $('#other-channels').innerHTML = ops.otherChannels.map(channel => `<div>
+    <dt>${esc(channel.label)}</dt><dd><strong>${esc(channel.status)}</strong><p>${esc(channel.note)}</p></dd>
+   </div>`).join('');
+  $('#geo-platforms').innerHTML = ops.geoPlatforms.map(label => `<li>${esc(label)}</li>`).join('');
+  $('#xhs-collections').innerHTML = ops.collectionDetails.map(item => `<li>
+    <small>${esc(item.key)}</small><div><strong>${externalLink(item.url, item.name, 'collection-link')}</strong><p>${esc(item.brief)}</p></div></li>`).join('');
+  $('#xhs-note').textContent = '每篇笔记只归入一个主题合集。' + ops.collectionNote;
+  $('#restrictions').innerHTML = ops.restrictions.map(item => `<li><strong>#${esc(item.workId)} ${esc(item.title)}</strong>　${esc(item.rule)}</li>`).join('');
+  $('#baseline-source').textContent = ops.sourceLabel;
+}
+
+function renderLedgerHighlights() {
+  const list = $('#recent-list');
+  const rows = DATA.ledgerHighlights || [];
+  if (!rows.length) {
+    list.textContent = '暂无台账摘录。';
+    return;
+  }
+  list.innerHTML = rows.map(row => `<article class="recent-row">
+    <time datetime="${esc(row.asOf)}" title="${esc(row.source)}">${esc(fmt(row.asOf))}</time>
+    <div><h3>#${esc(row.workId)}　${esc(row.title)}</h3><span class="record-status${row.status.includes('未通过') ? ' needs-review' : ''}">${esc(row.status)}</span>
+    <p>${esc(row.detail)}</p></div>
+  </article>`).join('');
+}
+
+function selectPlatform(key) {
+  const platform = DATA.currentOperations.standardPlatforms.find(item => item.key === key);
+  if (!platform) return;
+  selectedPlatform = key;
+  $('#platform-tabs').querySelectorAll('button').forEach(button => {
+    const active = button.dataset.key === key;
+    button.setAttribute('aria-selected', String(active));
+    button.tabIndex = active ? 0 : -1;
+  });
+  const panel = $('#platform-panel');
+  panel.setAttribute('aria-labelledby', 'tab-' + key);
+  const archived = DATA.accounts.find(item => item.key === key);
+  const earlierPlan = DATA.plannedChannels.find(item => item.key === key);
+  const url = platform.profileUrl || earlierPlan?.profileUrl || archived?.url;
+  const profileName = platform.profileName || earlierPlan?.profileName;
+  const linkLabel = platform.profileUrl || earlierPlan?.profileUrl ? '打开账号主页' : '打开平台入口';
+  const roles = ROLES[key];
+  let archive = '';
+  if (archived && roles) {
+    archive = `<details class="platform-history"><summary>11 月 1 日账号与运营记录</summary>
+      <p>${esc(archived.handle)} · 当时基数 ${esc(archived.baselineCount)} ${esc(archived.unit)}。</p>
+      <p>${esc(archived.coverRule)}；${esc(archived.collectionSupport)}。</p>
+      <p>${esc(roles.role)}。${esc(roles.audience)}</p><p>${esc(roles.focus)}</p><p>${esc(roles.adapt)}</p><p>${esc(roles.signal)}</p></details>`;
+  } else if (earlierPlan) {
+    archive = `<details class="platform-history"><summary>11 月 23 日建档计划</summary>
+      <p>${esc(earlierPlan.entry)} · ${esc(earlierPlan.nextStep)}</p>
+      <p>${externalLink(earlierPlan.entryUrl, '平台官方渠道资料', 'platform-proof')}</p>
+      <p>${esc(earlierPlan.paidOption)} · ${esc(earlierPlan.paidNote)} ${externalLink(earlierPlan.paidSourceUrl, '官方推广资料', 'platform-proof')}</p></details>`;
+  }
+  panel.innerHTML = `<div><h3 class="platform-name">${esc(platform.label)}</h3>
+      <p>${esc(profileName || '标准视频齐发 · all15')}</p>${externalLink(url, linkLabel, 'platform-account')}
+      ${key === 'xhs' ? '<p><a href="#curation" class="platform-proof">查看小红书 2027 九大合集</a></p>' : ''}
+    </div>
+    <div><dl><div><dt>${esc(DATA.currentOperations.evidenceDate)} · #${esc(DATA.currentOperations.workId)} 平台记录数</dt><dd class="platform-count">${esc(recordedCount(platform))}</dd></div>
+      <div><dt>本片回执</dt><dd>${esc(platform.evidence)} ${externalLink(platform.workUrl, platform.workLinkLabel || '查看本期作品', 'platform-proof')}</dd></div>
+      ${platform.distributionTargets?.length ? `<div><dt>企鹅号一处投稿 · 腾讯系五端同步</dt><dd>${esc(platform.distributionTargets.join('、'))}</dd></div>` : ''}
+    </dl>${archive}
+    </div>`;
 }
 
 function renderCurationAndCollections(){
@@ -124,15 +188,37 @@ function renderCurationAndCollections(){
  </article>`).join('');
 }
 
-function renderCalendar(){
- const dates=[...new Set(DATA.rows.map(r=>r.date))];
- if(!selectedDay||!dates.includes(selectedDay))selectedDay=dates[0];
- $('#week-title').textContent=`${DATA.snapshot.batchLabel} · 七平台核验与合集归属矩阵`;
- $('#day-tabs').innerHTML=dates.map(date=>`<button class="day-tab" id="day-${date}" role="tab" aria-selected="${date===selectedDay}" aria-controls="day-content" tabindex="${date===selectedDay?0:-1}" data-date="${date}">批次日期<strong>${date.slice(5).replace('-',' / ')}</strong></button>`).join('');
- $('#day-content').setAttribute('role','tabpanel');
- $('#day-content').setAttribute('aria-labelledby','day-'+selectedDay);
- $('#day-content').innerHTML=DATA.rows.filter(r=>r.date===selectedDay).map(row=>`<article class="slot">
-  <time class="slot-time">#${esc(row.workId)}<br><small style="font-size:11px;color:var(--muted)">${esc(row.time)}</small></time>
+function filterLedgerRows(rows, day, network, query) {
+  const terms = query.normalize('NFKC').trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return rows.filter(row => {
+    if (day !== 'all' && row.date !== day) return false;
+    const entries = network === 'all' ? Object.values(row.platforms) : [row.platforms[network]];
+    const fields = [row.workId, '#' + row.workId, row.theme, row.collection,
+      ...entries.flatMap(entry => entry ? [entry.note, entry.permalink] : [])];
+    const searchText = fields.filter(Boolean).join(' ').normalize('NFKC').toLowerCase();
+    return terms.every(term => searchText.includes(term));
+  });
+}
+
+function renderCalendar() {
+  const query = $('#work-search').value;
+  const rows = filterLedgerRows(DATA.rows, selectedDay, filter, query);
+  $('#day-tabs').querySelectorAll('[data-date]').forEach(button => {
+    const selected = button.dataset.date === selectedDay;
+    button.setAttribute('aria-selected', String(selected));
+    button.tabIndex = selected ? 0 : -1;
+  });
+  $('#day-content').setAttribute('role', 'tabpanel');
+  $('#day-content').setAttribute('aria-labelledby', 'day-' + selectedDay);
+  const dateLabel = selectedDay === 'all' ? '全部日期' : selectedDay;
+  const platformLabel = filter === 'all' ? '七个平台' : LABELS[filter];
+  $('#ledger-summary').textContent = `${dateLabel} · ${platformLabel} · 显示 ${rows.length} / ${DATA.rows.length} 个批次`;
+  if (!rows.length) {
+    $('#day-content').innerHTML = '<p class="ledger-empty">没有匹配的批次。可缩短关键词，或重置筛选查看全部记录。</p>';
+    return;
+  }
+  $('#day-content').innerHTML=rows.map(row=>`<article class="slot">
+  <div class="slot-time">#${esc(row.workId)}<small><time datetime="${esc(row.date)}" title="${esc(row.date)}">${esc(row.date.slice(5).replace('-', '/'))}</time><br>${esc(row.time)}</small></div>
   <div>
    <h4>${esc(row.theme)} <small>归入合集：${esc(row.collection)}</small></h4>
    <p class="row-source">片库与制作线：<a href="#sources">${esc(row.sourceLabel)}</a></p>
@@ -159,17 +245,74 @@ function renderMirrorsAndUpdates(){
 }
 
 function initTabs(){
- $('#platform-tabs').innerHTML=NETS.map(n=>`<button class="platform-tab" id="tab-${n}" role="tab" aria-selected="${n===selectedPlatform}" aria-controls="platform-panel" tabindex="${n===selectedPlatform?0:-1}" data-key="${n}">${LABELS[n]}</button>`).join('');
+ const directory = DATA.currentOperations.standardPlatforms;
+ $('#platform-tabs').innerHTML = directory.map(({key, label}) => `<button type="button" class="platform-tab" id="tab-${esc(key)}" role="tab" aria-selected="${key === selectedPlatform}" aria-controls="platform-panel" tabindex="${key === selectedPlatform ? 0 : -1}" data-key="${esc(key)}">${esc(label)}</button>`).join('');
  $('#platform-tabs').addEventListener('click',e=>{const b=e.target.closest('[data-key]');if(b)selectPlatform(b.dataset.key);});
  $('#platform-tabs').addEventListener('keydown',e=>{
   if(!['ArrowRight','ArrowLeft','Home','End'].includes(e.key))return;
   e.preventDefault();
-  let i=NETS.indexOf(selectedPlatform);
-  i=e.key==='Home'?0:e.key==='End'?NETS.length-1:(i+(e.key==='ArrowRight'?1:NETS.length-1))%NETS.length;
-  selectPlatform(NETS[i]);
-  $('#tab-'+NETS[i]).focus();
+  const index = directory.findIndex(platform => platform.key === selectedPlatform);
+  const count = directory.length;
+  const next = {Home: 0, End: count - 1, ArrowRight: (index + 1) % count, ArrowLeft: (index + count - 1) % count};
+  const key = directory[next[e.key]].key;
+  selectPlatform(key);
+  $('#tab-'+key).focus();
  });
- $('#day-tabs').addEventListener('click',e=>{const b=e.target.closest('[data-date]');if(b){selectedDay=b.dataset.date;renderCalendar();}});
+}
+
+function initLedger() {
+  const dateTabs = $('#day-tabs');
+  const search = $('#work-search');
+  const platforms = $('#platform-filter');
+  const dates = [...new Set(DATA.rows.map(row => row.date))].sort().reverse();
+  selectedDay = 'all';
+  dateTabs.innerHTML = ['all', ...dates].map(date => {
+    const label = date === 'all' ? '全部日期' : date.slice(5).replace('-', ' / ');
+    return `<button type="button" class="day-tab" id="day-${esc(date)}" data-date="${esc(date)}" role="tab" aria-controls="day-content"><strong>${esc(label)}</strong></button>`;
+  }).join('');
+  platforms.insertAdjacentHTML('beforeend', NETS.map(key => `<option value="${key}">${LABELS[key]}</option>`).join(''));
+  platforms.addEventListener('change', () => {
+    filter = platforms.value;
+    renderCalendar();
+  });
+  let hadQuery = false;
+  search.addEventListener('input', () => {
+    const hasQuery = Boolean(search.value.trim());
+    if (hasQuery && !hadQuery) selectedDay = 'all';
+    hadQuery = hasQuery;
+    renderCalendar();
+  });
+  $('#ledger-reset').addEventListener('click', () => {
+    search.value = '';
+    hadQuery = false;
+    platforms.value = filter = 'all';
+    selectedDay = 'all';
+    renderCalendar();
+    search.focus();
+  });
+  dateTabs.addEventListener('click', event => {
+    const tab = event.target.closest('[data-date]');
+    if (!tab) return;
+    selectedDay = tab.dataset.date;
+    renderCalendar();
+  });
+  dateTabs.addEventListener('keydown', event => {
+    const tabs = [...dateTabs.querySelectorAll('[data-date]')];
+    const index = tabs.indexOf(event.target);
+    if (index < 0) return;
+    const next = {
+      ArrowRight: (index + 1) % tabs.length,
+      ArrowLeft: (index + tabs.length - 1) % tabs.length,
+      Home: 0,
+      End: tabs.length - 1
+    }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    const tab = tabs[next];
+    selectedDay = tab.dataset.date;
+    renderCalendar();
+    tab.focus();
+  });
 }
 
 async function renderSources(){
@@ -180,7 +323,7 @@ async function renderSources(){
   const states={candidate:'候选登记',registered:'已登记',paused:'暂停'};
   const groups=[
    {role:'library',title:'唯一权威片库',description:'正式成品、多比例封面、统一准入与版本身份在这里汇合。'},
-   {role:'production-line',title:'四条供片制作线',description:'制作出处各有分工；统一入库后按同一准入规则承接国内七平台与海外六平台。'},
+   {role:'production-line',title:'四条供片制作线',description:'各制作线统一入库，供国内与海外平台按各自规格选用。'},
    {role:'discovery',title:'发现、预览与总台账协同入口',description:'用于在线审片预览与跨智能体台账交接，不重复计算独立作品数。'}
   ];
   const libraryCount=catalog.items.filter(x=>x.role==='library').length, lineCount=catalog.items.filter(x=>x.role==='production-line').length;
@@ -202,9 +345,10 @@ async function start(){
   const res=await fetch('data.json',{cache:'no-cache'});
   if(!res.ok)throw new Error('快照暂不可用');
   DATA=await res.json();
+  renderCurrentOperations();
+  renderLedgerHighlights();
   initTabs();
-  $('#platform-filter').insertAdjacentHTML('beforeend',NETS.map(n=>`<option value="${n}">${LABELS[n]}</option>`).join(''));
-  $('#platform-filter').addEventListener('change',e=>{filter=e.target.value;renderCalendar();});
+  initLedger();
   renderSnapshot();
   selectPlatform(selectedPlatform);
   renderCurationAndCollections();

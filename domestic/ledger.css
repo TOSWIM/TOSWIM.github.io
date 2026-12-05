@@ -1,0 +1,65 @@
+.ledger-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 12px;
+  align-items: end;
+  padding: 0 24px;
+}
+
+.ledger-search label {
+  grid-column: 1 / -1;
+  color: var(--ink2);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ledger-search input,
+.ledger-search button,
+.calendar-filters select {
+  min-height: 44px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: 6px;
+  font: inherit;
+}
+
+.ledger-search input {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 16px;
+}
+
+.ledger-search button {
+  padding: 6px 16px;
+  font-size: 14px;
+}
+
+.ledger-search input:focus-visible {
+  outline: 3px solid var(--aqua);
+  outline-offset: 2px;
+}
+
+.ledger-summary,
+.ledger-empty {
+  color: var(--ink2);
+  font-size: 14px;
+}
+
+.ledger-summary { margin: 8px 24px 14px; }
+.ledger-empty { padding: 12px 0; }
+.day-tab { min-height: 44px; }
+.slot-time small { display: block; color: var(--muted); font-size: 12px; }
+.slot .network-states .state { font-size: 12px; overflow-wrap: anywhere; }
+.slot .network-states a.state { padding: 6px 8px; }
+
+@media (max-width: 700px) {
+  .ledger-search { padding-inline: 16px; }
+  .ledger-summary { margin-inline: 16px; }
+  .day-tabs { grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); }
+  .ledger-search button { padding-inline: 10px; }
+}
+
+@media print {
+  .ledger-search { display: none; }
+}
