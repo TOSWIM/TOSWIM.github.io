@@ -150,3 +150,61 @@ input:focus-visible, a:focus-visible { outline: 3px solid var(--aqua); outline-o
 @media print {
   .restriction-note, .batch-result, .checkpoint-table tr, .channels-list > div { break-inside: avoid; }
 }
+
+.governance h3 { margin: 0 0 12px; font-size: 1.2rem; }
+.governance:focus { outline: none; }
+.governance:focus-visible > .section-head h2 { position: relative; }
+.governance:focus-visible > .section-head h2::before {
+  content: "";
+  position: absolute;
+  inset-block: .15em;
+  inset-inline-start: -9px;
+  border-inline-start: 3px solid var(--aqua);
+}
+.governance-intro {
+  padding: clamp(18px, 3vw, 28px);
+  border-inline-start: 4px solid var(--aqua);
+  border-radius: 0 12px 12px 0;
+  background: var(--aqua-soft);
+}
+.governance-intro h3 { color: var(--aqua); font-size: .95rem; }
+.governance-intro p { max-width: 46em; margin: 0; color: var(--ink2); }
+.governance-intro .governance-principle {
+  margin-bottom: 10px;
+  color: var(--ink);
+  font-size: clamp(1.15rem, 2.1vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.6;
+}
+.governance-principle > span { display: block; }
+.governance-principle b { display: inline-block; font-weight: inherit; }
+.governance-columns, .governance-roles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.governance-columns { margin-top: 18px; }
+.governance-block {
+  padding: clamp(16px, 2.2vw, 24px);
+  border: 1px solid var(--hair);
+  border-radius: 12px;
+  background: var(--raised);
+}
+.governance-definitions { margin: 0; }
+.governance-definitions > div { padding: 12px 0; border-top: 1px solid var(--hair); }
+.governance-definitions > div:last-child { padding-bottom: 0; }
+.governance-definitions dt, .governance-redlines strong { font-weight: 700; color: var(--ink); }
+.governance-definitions dd, .governance-redlines li p { margin: 4px 0 0; color: var(--ink2); }
+.governance-group { margin-top: 26px; }
+.governance-roles { gap: 0 24px; }
+.governance-redlines ol { margin: 0; padding-inline-start: 1.65rem; }
+.governance-redlines li { padding: 10px 0 10px 4px; border-top: 1px solid var(--hair); }
+.governance-redlines li::marker { color: var(--loss); font-weight: 700; }
+@media (max-width: 700px) {
+  .governance-columns, .governance-roles { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  .governance-columns, .governance-roles { display: block; }
+  .governance-block + .governance-block { margin-top: 14px; }
+  .governance-definitions > div, .governance-redlines li { break-inside: avoid; }
+}

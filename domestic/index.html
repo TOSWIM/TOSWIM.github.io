@@ -18,7 +18,7 @@
 <a class="skip" href="#main">跳至正文</a>
 <header class="topbar"><div class="top-inner">
   <a class="site-brand" href="#overview" aria-label="主理人泳镜侠，返回站点首页"><img src="assets/toswim-black.png" alt="TOSWIM" width="115" height="21"><span>主理人泳镜侠</span></a>
-  <nav aria-label="主要导航"><a href="#platforms">视频平台</a><a href="#recent">发布进展</a><a href="#channel-plan">其他渠道</a><a href="#geo">GEO 图文</a><a href="#curation">合集归档</a><a href="#calendar">历史记录</a><a href="#updates">站点信息</a></nav>
+  <nav aria-label="主要导航"><a href="#platforms">视频平台</a><a href="#governance">发布规则</a><a href="#recent">发布进展</a><a href="#channel-plan">其他渠道</a><a href="#geo">GEO 图文</a><a href="#curation">合集归档</a><a href="#calendar">历史记录</a><a href="#updates">站点信息</a></nav>
   <button type="button" class="icon-button" id="theme-toggle" aria-label="切换深色外观" title="切换外观">◐</button>
 </div></header>
 <main class="wrap" id="main">
@@ -109,6 +109,54 @@
     </tbody></table></div>
       <p>对高播放代表作优先检查封面、合集位置及商品关联。花费预算、修改账号核心设置和删除已发作品，均先交主理人确认。</p>
     </div></details>
+  </section>
+  <section class="section governance" id="governance" aria-labelledby="governance-title" tabindex="-1">
+    <div class="section-head"><h2 id="governance-title">管合发分 · 全球发布与协同规则</h2></div>
+    <div class="governance-intro">
+      <h3>一句话总纲</h3>
+      <p class="governance-principle"><span><b>源头同号、</b><b>过审同闸、</b><b>禁发同线、</b><b>总账合一；</b></span><span><b>授权分开、</b><b>版本分流、</b><b>专线分跑、</b><b>排期分算、</b><b>看板分展。</b></span></p>
+      <p>同一部 TOSWIM 作品，从诞生到走向国内与海外全部平台，<strong>后端管理高度合一（管合），前端分发独立畅跑（发分）</strong>——既保证品牌口径不走样、红线不漏网，又让国内外不同平台按各自节奏高效运转。</p>
+    </div>
+    <div class="governance-columns">
+      <section class="governance-block" aria-labelledby="governance-shared">
+        <h3 id="governance-shared">管合 · 四项统一</h3>
+        <dl class="governance-definitions">
+          <div><dt>源头同号</dt><dd>同一部作品不论发向国内还是海外，统一使用唯一作品编号与唯一母版归档源头，不重号、不建两套孤立片库。</dd></div>
+          <div><dt>过审同闸</dt><dd>作品完成后统一进入共用发布库的“待审锁定”状态；未经主理人明确过审与放行，任何国内或海外渠道均不得提前上传或排期。</dd></div>
+          <div><dt>禁发同线</dt><dd>凡被主理人定性为下架或禁发的作品（如 <code>#414</code>、<code>#428</code>），国内与海外一刀切同步封禁，彻底排除于待发队列与在架展示。</dd></div>
+          <div><dt>总账合一</dt><dd>国内外全部过审状态、放行记录、实发链接、定时排期与禁发红灯，全部归口汇总至唯一顶层业务总台账，作为全团队与各智能体的唯一事实依据。</dd></div>
+        </dl>
+      </section>
+      <section class="governance-block" aria-labelledby="governance-separate">
+        <h3 id="governance-separate">发分 · 五项独立</h3>
+        <dl class="governance-definitions">
+          <div><dt>授权分开</dt><dd>过审只审一次，但发片口令国内与海外分别独立授权：给国内的口令只触发国内发片，给海外的口令只触发海外发片，互不自动连带。</dd></div>
+          <div><dt>版本分流</dt><dd>同一部作品按目标平台规格自动匹配对应成品：国内主力采用 4K 竖版（限宽平台自动切 1080p）；海外按需选用纯英净版、英文字幕版或适配分辨率，配齐对应语种标题、正文与多比例官方封面。</dd></div>
+          <div><dt>专线分跑</dt><dd>国内标准视频（现行 <code>all15</code>，待审平台通过后扩至 <code>all17</code>）、海外标准视频（现行 7 平台原生直发，新增入网渠道冷启动静置）、国内 5 平台 GEO 图文各自走独立账号环境与发布通道，风控隔离、互不卡顿。</dd></div>
+          <div><dt>排期分算</dt><dd>国内按北京时间节点与单平台日限额灵活错峰；海外按目标受众时区（如美东节奏）与各平台预约窗口独立排期，并在总台账下各自维护机器防重细账。</dd></div>
+          <div><dt>看板分展</dt><dd>对外运营看板拆分为<strong>国内运营站</strong>与<strong>海外运营站</strong>两套独立视图（各保持主站 / GitHub Pages / 飞书妙搭三端同源），分别呈现对应区域的平台水位、作品回执与合集归档。</dd></div>
+        </dl>
+      </section>
+    </div>
+    <section class="governance-group" aria-labelledby="governance-roles">
+      <h3 id="governance-roles">四方协作分工</h3>
+      <dl class="governance-definitions governance-roles">
+        <div><dt>主理人（唯一拍板人）</dt><dd>定选题与策略、审片过审、分别下达国内/海外发片口令、审批删帖/投流/改账号等高风险事项。</dd></div>
+        <div><dt>制片线（多线并行）</dt><dd>产出母版、多比例官方封面与中英文发布说明，归档后锁定待审；过审时一次性备齐国内与海外发布口令。</dd></div>
+        <div><dt>AG（前线发布总枢 ＋ 总账维护 ＋ 独立验真）</dt><dd>执掌《国内平台发布中枢》与《海外平台发布中枢》全量视频发布及 GEO 图文试跑；发完实时回写唯一顶层总台账；并在运营站更新后执行独立交叉验真。</dd></div>
+        <div><dt>CG（三端看板建站 ＋ 账号台账 ＋ 顶层规划）</dt><dd>读取唯一总台账定期刷新国内/海外运营站三端镜像，维护全平台账号台账与长线运营规划，并在主理人当次特批时作为视频发布备胎。</dd></div>
+      </dl>
+    </section>
+    <section class="governance-group governance-redlines" aria-labelledby="governance-redlines">
+      <h3 id="governance-redlines">五条全员红线</h3>
+      <ol>
+        <li><strong>无过审、无口令绝不发片</strong><p>未放行作品严禁提前上传、预热或排期。</p></li>
+        <li><strong>三类高风险动作必先请示</strong><p>删除已发内容、花钱投流、修改账号核心信息，一律先获主理人明确同意。</p></li>
+        <li><strong>统一零 AI 生成声明</strong><p>国内外全平台均不勾选 AI 生成标注，亦不虚构“实拍”声明。</p></li>
+        <li><strong>品牌视觉与禁发红灯零妥协</strong><p>画面只用官方标准版 TOSWIM 标识；对外不写产品年份；禁发片全球同步拦截。</p></li>
+        <li><strong>公开展示严守安全白名单</strong><p>对外看板与文档绝不泄露本地磁盘路径、调试配置、账号密码或内部私密凭证。</p></li>
+      </ol>
+    </section>
   </section>
   <section class="section updates" id="updates" aria-labelledby="updates-title">
     <div class="section-head"><div><h2 id="updates-title">分工与站点信息</h2></div><button class="button secondary" id="print-plan" type="button">打印当前视图</button></div>
