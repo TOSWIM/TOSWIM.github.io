@@ -116,3 +116,52 @@ html[data-theme=dark]{--ground:#0a1216;--surface:#111c21;--raised:#15222a;--ink:
   .gov-rule-group + .gov-rule-group { margin-top: 1rem; }
   .gov-rules > div, .gov-people > div, .gov-limits li, .gov-summary { break-inside: avoid; }
 }
+
+/* December operating records */
+.ops-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 0 1.2rem;
+}
+.ops-summary > div, .day-reader {
+  min-width: 0;
+  padding: clamp(1rem, 2.6vw, 1.5rem);
+  border: 1px solid var(--hair);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.ops-summary dt, .plan-picker label, .plan-time span, .post-links small {
+  color: var(--ink2);
+  font-size: .875rem;
+}
+.ops-summary dd {margin: .25rem 0;}
+.ops-summary dd strong {font: 600 2.2rem var(--num); color: var(--aqua);}
+.ops-summary p, .plan-list p, .work-receipt-body p {margin: .35rem 0 0; color: var(--ink2);}
+.plan-picker {display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;}
+.plan-picker select {min-height: 42px; margin-left: .2rem; border: 1px solid var(--hair); border-radius: 6px; padding: .35rem .65rem; color: var(--ink); background: var(--raised);}
+.plan-list, .post-links {list-style: none; padding: 0; margin: .8rem 0 0;}
+.plan-list li {display: grid; grid-template-columns: 150px minmax(0,1fr); gap: 1rem; border-top: 1px solid var(--hair); padding: .75rem 0; margin: 0;}
+.plan-time strong, .plan-time span {display: block; font-variant-numeric: tabular-nums;}
+.plan-lane {font-size: .9rem;}
+.seat-status {font-weight: 650;}
+.seat-ready {color: var(--aqua);}
+.seat-attention {color: var(--warn);}
+.seat-paused {color: var(--loss);}
+.ops-footnote {margin: .85rem 0 0; color: var(--ink2); font-size: .9rem;}
+.day-reader a, .sample-link, .governance-edition a {color: var(--aqua); text-decoration: underline; text-underline-offset: .2em;}
+.sample-links {display: flex; flex-wrap: wrap; gap: .45rem .85rem;}
+.work-receipt {border-bottom: 1px solid var(--hair); padding: .8rem 0;}
+.work-receipt summary {cursor: pointer; line-height: 1.6; font-size: 1.03rem;}
+.work-receipt summary > span:last-child {margin-left: .8rem; color: var(--aqua); white-space: nowrap; font-variant-numeric: tabular-nums;}
+.work-receipt-body {margin: .5rem 0 1rem;}
+.post-links {display: grid; grid-template-columns: repeat(auto-fit,minmax(145px,1fr)); gap: .7rem 1rem;}
+.post-links li {margin: 0;}
+.post-links small {display:block;}
+.governance-edition {margin: 1rem 0; color: var(--ink2); font-size: .9rem;}
+@media (max-width: 650px) {
+  .ops-summary {grid-template-columns: minmax(0,1fr);}
+  .plan-list li {grid-template-columns: minmax(0,1fr); gap: .25rem;}
+  .plan-time {display: flex; flex-wrap: wrap; gap: .35rem .7rem; align-items: baseline;}
+  .post-links {grid-template-columns: repeat(2,minmax(0,1fr));}
+}

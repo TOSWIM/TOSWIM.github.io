@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "contentVersion": "2026.10.22.39",
+  "contentVersion": "2026.10.22.40",
   "generatedAt": "2026-11-07T00:41:48.747499Z",
   "timezone": "Asia/Shanghai",
   "snapshot": {
@@ -1001,6 +1001,12 @@
       "date": "2026-12-06",
       "title": "新增「管合发分 · 全球发布与协同规则」",
       "detail": "顶栏「发布规则」可直接查看一句话总纲、四项统一、五项独立、四方协作分工和五条全员红线。"
+    },
+    {
+      "version": "2026.10.22.40",
+      "date": "2026-12-12",
+      "title": "12 月四时段排期、平台状态与作品回执更新",
+      "detail": "新增 49 支追平片与七支品宣的日期查询，登记两次海外执行失败和五部作品的 55 条历史平台回执。更新 LinkedIn、Reddit、Strava 与 Snapchat 状态。"
     }
   ],
   "latestNamed": {

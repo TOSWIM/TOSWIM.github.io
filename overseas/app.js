@@ -111,18 +111,116 @@ function renderSnapshot(){
  const namedList=Array.isArray(DATA.namedPublications)&&DATA.namedPublications.length?DATA.namedPublications:(DATA.latestNamed?[DATA.latestNamed]:[]),namedPanel=$('#named-latest');
  if(namedPanel){namedPanel.hidden=!namedList.length;if(namedList.length){const total=namedList.reduce((sum,named)=>sum+named.links.length,0);$('#named-latest-title').textContent=`近期点名直发 · ${namedList.length}部作品，${total}条原帖已核验`;$('#named-latest-body').innerHTML=`<p>点名作品单独计数，不抵扣本周常规目标。以下均已核验作者、完整正文和两处不同动态画面；各平台首验时间分别保留。</p><div class="two-col">${namedList.map(named=>`<article class="control-card"><h3>${esc(named.workId)} · ${esc(named.title)}</h3><p>${esc(named.durationSeconds)}秒原片 · ${named.links.length}/6 原帖已核验</p><p>${named.links.map(p=>`<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${LABELS[p.platform]}&nbsp;↗</a>`).join(' · ')}</p><p class="micro">本片首验全部完成：${fmt(named.verifiedAt)}（北京时间）。站点更新不代表平台指标刷新。</p></article>`).join('')}</div>`;}}
 }
-function selectPlatform(key){
- selectedPlatform=key;const a=PLATFORM_CONFIG.accounts.find(x=>x.key===key),r=a.role??ROLES[key],v=derive().per[key];
- $('#platform-tabs').querySelectorAll('button').forEach(b=>{b.setAttribute('aria-selected',String(b.dataset.key===key));b.tabIndex=b.dataset.key===key?0:-1;});
- $('#platform-panel').setAttribute('aria-labelledby','tab-'+key);
- const sample=[...currentRows()].reverse().find(row=>row.platforms[key]?.state==='verified'),url=sample?.platforms[key]?.permalink;
- const record=a.cohort==='expansion'?'新增基线 / 0 帖 · '+esc(a.postCountAsOf)+'（AG 交接）':v?'11月历史周表 / '+v.native+'已验 · '+v.future+'未来 · '+v.due+'待核 · '+v.held+'暂停':'历史记录 / 11月22日运营许可保留；12月5日恢复及原帖另列';
- const proof=a.proofs?.map(p=>'<p class="route"><a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer">作品 '+esc(p.workId)+' 原帖</a><br>AG 报告公开时间 / '+esc(p.reportedPublishedAt)+'（精确到分钟）</p>').join('')??'';
- $('#platform-panel').innerHTML='<div><div class="platform-name">'+esc(a.label)+'</div><h3 class="platform-role">'+esc(r.role)+'</h3><p class="community-confirmed">'+esc(a.statusLabel)+'</p><a class="platform-account" href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">'+esc(a.handle)+'</a>'+(a.secondaryUrl?'<p><a class="platform-account" href="'+esc(a.secondaryUrl)+'" target="_blank" rel="noopener noreferrer">Substack 个人主页</a></p>':'')+'<p class="route">运营负责 / '+esc(a.owner)+'<br>执行说明 / '+esc(a.route)+'<br>状态证据 / '+esc(a.evidenceDate)+' · '+esc(a.evidenceType)+'<br>'+record+'</p>'+proof+(url?'<a class="platform-proof" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">查看保存的原帖证据</a>':'')+'</div><dl><div><dt>内容职责</dt><dd>'+esc(r.focus)+'</dd></div><div><dt>平台适配重点</dt><dd>'+esc(r.adapt)+'</dd></div><div><dt>优先观察信号</dt><dd>'+esc(r.signal)+'</dd></div>'+(a.acceptance?'<div><dt>已验收内容 · '+esc(a.evidenceDate)+'</dt><dd>'+esc(a.acceptance)+'</dd></div><div><dt>待办 / 后续规划</dt><dd>'+esc(a.nextStep)+'</dd></div>':'<div><dt>历史与当前状态</dt><dd>'+esc(a.statusNote)+'</dd></div>')+'</dl>';
+function publicLink(url, label, className = '') {
+  return '<a class="' + esc(className) + '" href="' + esc(url) +
+    '" target="_blank" rel="noopener noreferrer">' + esc(label) + '</a>';
 }
-function renderExpansion(){
- const accounts=PLATFORM_CONFIG.accounts.filter(a=>a.cohort==='expansion');
- $('#expansion-rows').innerHTML=accounts.map(a=>'<tr><th scope="row">'+esc(a.label)+'<span class="seat-number">第 '+a.seat+' 席</span></th><td><a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">'+esc(a.url)+'</a>'+(a.secondaryUrl?'<br><a href="'+esc(a.secondaryUrl)+'" target="_blank" rel="noopener noreferrer">个人主页</a>':'')+'</td><td><strong class="status-'+(a.key==='linkedin'?'pending':'ready')+'">'+esc(a.statusLabel)+'</strong><span class="evidence-date">'+esc(a.evidenceDate)+' · AG 实测交接</span><p>'+esc(a.acceptance)+'</p></td><td>'+esc(a.nextStep)+'</td></tr>').join('');
+
+function samplePosts(platform) {
+  return PLATFORM_CONFIG.operations.proofWorks.flatMap(work => {
+    const post = work.receipts.find(item => item.platform === platform);
+    return post ? [{work, post}] : [];
+  });
+}
+
+function selectPlatform(key) {
+  selectedPlatform = key;
+  const account = PLATFORM_CONFIG.accounts.find(item => item.key === key);
+  const role = account.role ?? ROLES[key];
+  const panel = $('#platform-panel');
+  for (const tab of $('#platform-tabs').querySelectorAll('button')) {
+    const active = tab.dataset.key === key;
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+  }
+  panel.setAttribute('aria-labelledby', 'tab-' + key);
+  const proofs = samplePosts(key);
+  const samples = proofs.map(({work, post}) =>
+    publicLink(post.url, '#' + work.id, 'sample-link')).join(' ');
+  const archived = derive().per[key];
+  const oldLink = [...currentRows()].reverse().find(row =>
+    row.platforms[key]?.state === 'verified')?.platforms[key]?.permalink;
+  const history = archived
+    ? '<p class="route">11月所选周记录 · ' + archived.native + ' 已验，' +
+      archived.future + ' 未来，' + archived.due + ' 到点待核，' + archived.held + ' 暂停。' +
+      (oldLink ? ' ' + publicLink(oldLink, '历史样本原帖') : '') + '</p>' : '';
+  const profile = publicLink(account.url, account.handle, 'platform-account');
+  const secondary = account.secondaryUrl ? ' · ' + publicLink(account.secondaryUrl, '个人主页', 'platform-account') : '';
+  panel.innerHTML =
+    '<div><div class="platform-name">' + esc(account.label) + '</div><h3 class="platform-role">' +
+    esc(role.role) + '</h3><p class="seat-status ' + esc(account.tone) + '">' +
+    esc(account.statusLabel) + '</p>' + profile + secondary +
+    '<p class="route">分工 · ' + esc(account.owner) + '<br>状态依据 · ' + esc(account.evidenceDate) +
+    '，' + esc(account.statusSource) + '</p>' +
+    (proofs.length ? '<div class="sample-links" aria-label="本次五部样本的历史原帖">' + samples + '</div>' : '') +
+    history + '</div><dl><div><dt>最近记录</dt><dd>' + esc(account.statusNote) +
+    '</dd></div><div><dt>执行安排</dt><dd>' + esc(account.route) +
+    '</dd></div><div><dt>内容建议</dt><dd>' + esc(role.focus) +
+    '</dd></div><div><dt>观察指标</dt><dd>' + esc(role.signal) + '</dd></div></dl>';
+}
+
+function renderExpansion() {
+  const added = PLATFORM_CONFIG.accounts.filter(account => account.cohort === 'expansion');
+  $('#expansion-rows').innerHTML = added.map(account =>
+    '<tr><th scope="row">' + esc(account.label) +
+    '<span class="seat-number">第 ' + account.seat + ' 席</span></th><td>' +
+    publicLink(account.url, account.secondaryUrl ? '品牌专栏' : account.handle) +
+    (account.secondaryUrl ? '<br>' + publicLink(account.secondaryUrl, '个人主页') : '') +
+    '</td><td><strong class="seat-status ' + esc(account.tone) + '">' + esc(account.statusLabel) +
+    '</strong><span class="evidence-date">' + esc(account.evidenceDate) + ' · ' + esc(account.statusSource) +
+    '</span></td><td>' + esc(account.statusNote) + '</td></tr>').join('');
+}
+
+function renderDecember() {
+  const ops = PLATFORM_CONFIG.operations;
+  const calendar = $('#december-date');
+  const dates = [...new Set(ops.calendar.map(row => row.est.slice(0,10)))];
+  calendar.replaceChildren(...dates.map(day => new Option(day.slice(5).replace('-',' / '), day)));
+  calendar.value = dates.includes(ops.reviewDate) ? ops.reviewDate : dates[0];
+  function showDay() {
+    const chosen = ops.calendar.filter(row => row.est.startsWith(calendar.value));
+    $('#december-day-title').textContent = calendar.value + ' 美东计划 · ' + chosen.length + ' 支作品';
+    $('#december-day-list').innerHTML = chosen.map(row => {
+      const attention = row.status === 'dispatchFailed' || row.status === 'tiktokPending';
+      const result = row.status === 'early'
+        ? ' · <a href="#receipt-' + esc(row.film) + '">查看提前实发回执</a>' : '';
+      const reported = row.runAt ? ' · 执行记录 ' + esc(row.runAt.slice(5,16).replace('T',' ')) + ' 北京时间' : '';
+      return '<li><div class="plan-time"><strong>' + esc(row.est.slice(11)) +
+        ' EST</strong><span>北京 ' + esc(row.beijing.slice(5)) +
+        '</span></div><div><strong>#' + esc(row.film) + ' ' + esc(row.title) +
+        '</strong><p><span class="plan-lane">' + esc(row.lane) + '</span> · <span class="' +
+        (attention ? 'seat-attention' : '') + '">' + esc(row.label) + '</span>' + result + reported + '</p></div></li>';
+    }).join('');
+  }
+  calendar.addEventListener('change',showDay);
+  showDay();
+  const datesForWork = work => work.asOf.slice(0,16).replace('T',' ');
+  $('#recent-work-list').innerHTML = [...ops.proofWorks].sort((a,b) =>
+    b.asOf.localeCompare(a.asOf) || Number(a.id) - Number(b.id)).map(work => {
+    const links = work.receipts.map(post => {
+      const label = LABELS[post.platform];
+      const date = post.nativeTimestamp
+        ? fmt(post.nativeTimestamp) : post.recordedAt.slice(5,16).replace('T',' ');
+      const kind = post.nativeTimestamp ? '原生记录' : '交接记录';
+      return '<li>' + publicLink(post.url,label,'sample-link') + '<small>' + esc(kind + ' ' + date) + '</small></li>';
+    }).join('');
+    const note = work.note ? '<p class="receipt-note">' + esc(work.note) + '</p>' : '';
+    return '<details class="work-receipt" id="receipt-' + esc(work.id) + '"><summary><span><strong>#' +
+      esc(work.id) + '</strong> ' + esc(work.title) + '</span><span>' + work.receipts.length + '/13 席</span></summary>' +
+      '<div class="work-receipt-body"><p>截至 ' + esc(datesForWork(work)) +
+      '（北京时间）的登记记录</p>' + note + '<ul class="post-links">' + links + '</ul></div></details>';
+  }).join('');
+  function revealReceipt() {
+    const id = location.hash.slice(1);
+    if (!/^receipt-\d+$/.test(id)) return;
+    const el = document.getElementById(id);
+    if (el instanceof HTMLDetailsElement) {
+      el.open = true;
+      requestAnimationFrame(() => el.scrollIntoView({block: 'start'}));
+    }
+  }
+  window.addEventListener('hashchange',revealReceipt);
+  revealReceipt();
 }
 
 function renderCalendar(){
@@ -159,7 +257,7 @@ async function renderSources(){
  }catch(err){$('#source-cards').textContent='来源清单暂未加载成功，请稍后刷新。具体作品仍以已登记的来源和授权记录为准。';console.error(err);}
 }
 async function start(){
- try{const [res,platformRes]=await Promise.all([fetch('data.json',{cache:'no-cache'}),fetch('platforms.json',{cache:'no-cache'})]);if(!res.ok||!platformRes.ok)throw new Error('站点资料暂不可用');[DATA,PLATFORM_CONFIG]=await Promise.all([res.json(),platformRes.json()]);if(PLATFORM_CONFIG.schemaVersion!=='1.0'||PLATFORM_CONFIG.accounts.length!==13||new Set(PLATFORM_CONFIG.accounts.map(a=>a.key)).size!==13)throw new Error('平台登记待核对');PLATFORM_KEYS=PLATFORM_CONFIG.accounts.map(a=>a.key);for(const a of PLATFORM_CONFIG.accounts)LABELS[a.key]=a.label;renderExpansion();if(DATA.schemaVersion!=='1.0'||!Array.isArray(currentRows())||currentRows().length<1)throw new Error('快照格式待核对');initTabs();initMonthlyPlan();$('#platform-filter').insertAdjacentHTML('beforeend',NETS.map(n=>`<option value="${n}">${LABELS[n]}</option>`).join(''));$('#platform-filter').addEventListener('change',e=>{filter=e.target.value;renderCalendar();});renderSnapshot();selectPlatform(selectedPlatform);renderCalendar();renderUpdates();setInterval(()=>{renderSnapshot();selectPlatform(selectedPlatform);renderCalendar();renderMonthlyPlan();},60000);}catch(err){$('#freshness').classList.add('attention');$('#freshness').textContent='执行快照暂未加载成功，不能据此判断已发或失败。方案正文仍可阅读，请稍后重新打开站点。';console.error(err);}
+ try{const [res,platformRes]=await Promise.all([fetch('data.json',{cache:'no-cache'}),fetch('platforms.json',{cache:'no-cache'})]);if(!res.ok||!platformRes.ok)throw new Error('站点资料暂不可用');[DATA,PLATFORM_CONFIG]=await Promise.all([res.json(),platformRes.json()]);if(PLATFORM_CONFIG.schemaVersion!=='1.0'||PLATFORM_CONFIG.accounts.length!==13||new Set(PLATFORM_CONFIG.accounts.map(a=>a.key)).size!==13)throw new Error('平台登记待核对');PLATFORM_KEYS=PLATFORM_CONFIG.accounts.map(a=>a.key);for(const a of PLATFORM_CONFIG.accounts)LABELS[a.key]=a.label;renderExpansion();renderDecember();if(DATA.schemaVersion!=='1.0'||!Array.isArray(currentRows())||currentRows().length<1)throw new Error('快照格式待核对');initTabs();initMonthlyPlan();$('#platform-filter').insertAdjacentHTML('beforeend',NETS.map(n=>`<option value="${n}">${LABELS[n]}</option>`).join(''));$('#platform-filter').addEventListener('change',e=>{filter=e.target.value;renderCalendar();});renderSnapshot();selectPlatform(selectedPlatform);renderCalendar();renderUpdates();setInterval(()=>{renderSnapshot();selectPlatform(selectedPlatform);renderCalendar();renderMonthlyPlan();},60000);}catch(err){$('#freshness').classList.add('attention');$('#freshness').textContent='执行快照暂未加载成功，不能据此判断已发或失败。方案正文仍可阅读，请稍后重新打开站点。';console.error(err);}
 }
 let savedTheme=null;try{savedTheme=localStorage.getItem('founder-ops-theme');}catch{}
 if(['light','dark'].includes(savedTheme))document.documentElement.dataset.theme=savedTheme;

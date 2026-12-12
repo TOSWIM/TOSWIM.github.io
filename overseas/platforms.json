@@ -1,24 +1,24 @@
 {
   "schemaVersion": "1.0",
-  "updatedOn": "2026-12-06",
+  "updatedOn": "2026-12-12",
   "title": "主理人泳镜侠 · 海外13席运营规划",
   "source": {
-    "id": "AG-066",
-    "date": "2026-12-06",
-    "handoffAt": "2026-12-06T04:08:00+08:00",
-    "label": "AG 实测交接与账号总表",
-    "verification": "采用 AG 已完成的验收记录；本站更新不表示重新登录或重新核验社交平台。"
+    "date": "2026-12-12",
+    "label": "AG 发布回执、追平台账、日更周表与执行记录",
+    "verification": "12月12日核对保存资料。作品链接、账号变更和排期使用各自的原始记录时间。"
   },
   "enrolledCount": 13,
   "reservedCount": 1,
   "videoPlatforms": [
-    "x",
-    "instagram",
-    "facebook",
     "youtube",
-    "pinterest",
+    "instagram",
     "tiktok",
-    "reddit"
+    "facebook",
+    "x",
+    "pinterest",
+    "reddit",
+    "threads",
+    "linkedin"
   ],
   "communityPlatforms": [
     "reddit",
@@ -26,8 +26,6 @@
     "quora"
   ],
   "expansionVideoCandidates": [
-    "threads",
-    "linkedin",
     "snapchat"
   ],
   "accounts": [
@@ -41,12 +39,14 @@
       "seat": 1,
       "cohort": "existing",
       "layer": "video",
-      "status": "native_operational_reported",
-      "statusLabel": "原生发布已入网",
-      "statusSource": "AG-066 与账号总表（2026-12-06）",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+      "status": "published_evidence",
+      "statusLabel": "已有原生发布回执",
+      "statusSource": "AG-070、072、074、075",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusNote": "五部样本各有该平台的原帖，#315 为最近一次完整样本。",
+      "tone": "seat-ready",
+      "sampleReceiptCount": 5
     },
     {
       "key": "instagram",
@@ -58,12 +58,14 @@
       "seat": 2,
       "cohort": "existing",
       "layer": "video",
-      "status": "native_operational_reported",
-      "statusLabel": "原生发布已入网",
-      "statusSource": "AG-066 与账号总表（2026-12-06）",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+      "status": "published_evidence",
+      "statusLabel": "已有原生发布回执",
+      "statusSource": "AG-070、072、074、075",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusNote": "五部样本各有该平台的原帖，#315 为最近一次完整样本。",
+      "tone": "seat-ready",
+      "sampleReceiptCount": 5
     },
     {
       "key": "tiktok",
@@ -75,12 +77,14 @@
       "seat": 3,
       "cohort": "existing",
       "layer": "video",
-      "status": "native_operational_reported",
-      "statusLabel": "原生发布已入网",
-      "statusSource": "AG-066 与账号总表（2026-12-06）",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+      "status": "published_evidence",
+      "statusLabel": "已有原生发布回执",
+      "statusSource": "AG-070、072、074、075",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusNote": "五部样本各有该平台的原帖，#315 为最近一次完整样本。",
+      "tone": "seat-ready",
+      "sampleReceiptCount": 5
     },
     {
       "key": "facebook",
@@ -92,12 +96,14 @@
       "seat": 4,
       "cohort": "existing",
       "layer": "video",
-      "status": "native_operational_reported",
-      "statusLabel": "原生发布已入网",
-      "statusSource": "AG-066 与账号总表（2026-12-06）",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+      "status": "published_evidence",
+      "statusLabel": "已有原生发布回执",
+      "statusSource": "AG-070、072、074、075",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusNote": "五部样本各有该平台的原帖，#315 为最近一次完整样本。",
+      "tone": "seat-ready",
+      "sampleReceiptCount": 5
     },
     {
       "key": "x",
@@ -109,12 +115,14 @@
       "seat": 5,
       "cohort": "existing",
       "layer": "video",
-      "status": "native_operational_reported",
-      "statusLabel": "原生发布已入网",
-      "statusSource": "AG-066 与账号总表（2026-12-06）",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+      "status": "published_evidence",
+      "statusLabel": "已有原生发布回执",
+      "statusSource": "AG-070、072、074、075",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusNote": "五部样本各有该平台的原帖，#315 为最近一次完整样本。",
+      "tone": "seat-ready",
+      "sampleReceiptCount": 5
     },
     {
       "key": "pinterest",
@@ -126,24 +134,26 @@
       "seat": 6,
       "cohort": "existing",
       "layer": "video",
-      "status": "native_operational_reported",
-      "statusLabel": "原生发布已入网",
-      "statusSource": "AG-066 与账号总表（2026-12-06）",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+      "status": "published_evidence",
+      "statusLabel": "已有原生发布回执",
+      "statusSource": "AG-070、072、074、075",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusNote": "五部样本各有该平台的原帖，#315 为最近一次完整样本。",
+      "tone": "seat-ready",
+      "sampleReceiptCount": 5
     },
     {
       "key": "reddit",
       "label": "Reddit",
       "handle": "u/TOSWIM_Founder",
       "url": "https://www.reddit.com/user/TOSWIM_Founder/",
-      "route": "AG 负责主理人个人主页视频与既有队列；CG 负责社区深度互动和运营策略。",
-      "owner": "AG 主页视频 / CG 社区深度运营",
-      "status": "restored_reported",
-      "statusLabel": "AG 已核实解封恢复",
+      "route": "主页视频与社区互动均暂停，等待申诉结果及主理人恢复口令。",
+      "owner": "AG 主页视频 / CG 社区运营，目前均暂停",
+      "status": "appeal_pending_silent",
+      "statusLabel": "申诉审核中 · 全线静默",
       "confirmedOn": "2026-11-22",
-      "statusSource": "AG-064（2026-12-05 12:49）及 AG-066",
+      "statusSource": "AG-071、073",
       "metrics": {
         "posts": null,
         "comments": null,
@@ -154,9 +164,9 @@
       "seat": 7,
       "cohort": "existing",
       "layer": "video",
-      "evidenceDate": "2026-12-05",
-      "evidenceType": "AG 实测交接",
-      "statusNote": "413 已发通；后续队列由 AG 统管，本站不把计划到点转为已发。",
+      "evidenceDate": "2026-12-07",
+      "evidenceType": "AG 逐项登记",
+      "statusNote": "12 月 6 日晚暂停。主理人于 12 月 7 日 06:39 确认已提交申诉，本轮未取得恢复回执。此前原帖保留其登记时间。",
       "proofs": [
         {
           "url": "https://www.reddit.com/r/u_TOSWIM_Founder/comments/1yd8zwn/deep_skin_bold_black_good_puppies_dark_thorn/",
@@ -165,7 +175,9 @@
           "timePrecision": "minute",
           "source": "AG-064"
         }
-      ]
+      ],
+      "tone": "seat-paused",
+      "sampleReceiptCount": 2
     },
     {
       "seat": 8,
@@ -176,18 +188,18 @@
       "cohort": "expansion",
       "layer": "video",
       "enrolled": true,
-      "status": "enrolled_cold_start",
-      "statusLabel": "已入网 · 0 帖静置",
-      "acceptance": "直绑现有 Instagram；泳镜侠头像、显示名、品牌作品站外链已公开生效。",
-      "nextStep": "补充一句英文个性签名；新号静置后按口令接入。",
-      "owner": "AG 扩编统筹 / 各平台运营分工",
-      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusSource": "AG-066 与账号总表",
-      "publishedPosts": 0,
-      "postCountBasis": "AG-066 新增六席冷启动基线",
-      "postCountAsOf": "2026-12-06",
+      "status": "published_evidence",
+      "statusLabel": "已有原帖",
+      "acceptance": "五部样本均有 Threads 原帖，最近登记的是 #315。",
+      "nextStep": "AG 原生发布，按作品逐条保留链接。",
+      "owner": "AG · 海外平台发布中枢",
+      "route": "AG 原生发布，按作品逐条保留链接。",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusSource": "AG-070、072、074、075",
+      "publishedPosts": null,
+      "postCountBasis": "账号总量待原生观测，五部样本回执单独计数。",
+      "postCountAsOf": null,
       "metricsAsOf": null,
       "metrics": {
         "views": null,
@@ -200,6 +212,14 @@
         "focus": "主理人短观察、话题讨论与适合社区的作品说明。",
         "adapt": "沿用品牌身份，围绕具体话题组织短文；外链用途按实际需求核对。",
         "signal": "回复质量、原生可见浏览与主页访问；未采集值留空。"
+      },
+      "tone": "seat-ready",
+      "statusNote": "五部样本均有 Threads 原帖，最近登记的是 #315。",
+      "sampleReceiptCount": 5,
+      "launchBaseline": {
+        "asOf": "2026-12-06",
+        "publishedPosts": 0,
+        "scope": "12月6日入网时登记"
       }
     },
     {
@@ -211,18 +231,18 @@
       "cohort": "expansion",
       "layer": "video",
       "enrolled": true,
-      "status": "identity_review_pending",
-      "statusLabel": "实名审核中 · 0 帖",
-      "acceptance": "账号已建立并提交官方身份认证；英文 About 已写入。",
-      "nextStep": "等待审核通过，再完善头像、横幅、Headline、英文短链和公司页。",
-      "owner": "AG 扩编统筹 / 各平台运营分工",
-      "route": "实名审核中，等待官方审核结果；审核期间不进行自动化操作。",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusSource": "AG-066 与账号总表",
-      "publishedPosts": 0,
-      "postCountBasis": "AG-066 新增六席冷启动基线",
-      "postCountAsOf": "2026-12-06",
+      "status": "identity_verified_published",
+      "statusLabel": "实名已过审 · 5部有原帖",
+      "acceptance": "12 月 7 日已完成实名核验与主页更新。#305、#309、#239、#316、#315 均有原生视频回执。",
+      "nextStep": "AG 负责原生视频与同作品封面，并逐帖登记。",
+      "owner": "AG · 海外平台发布中枢",
+      "route": "AG 负责原生视频与同作品封面，并逐帖登记。",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusSource": "AG-073 至 AG-075",
+      "publishedPosts": null,
+      "postCountBasis": "账号总量待原生观测，五部样本回执单独计数。",
+      "postCountAsOf": null,
       "metricsAsOf": null,
       "metrics": {
         "views": null,
@@ -233,8 +253,16 @@
         "role": "专业身份与商业交流",
         "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
         "focus": "以有依据的产品、品牌与经营观察建立专业表达。",
-        "adapt": "实名审核期间零自动化触碰；计划短链与公司页不能写成已开通。",
+        "adapt": "已完成实名审核和主页更新，视频采用对应作品封面。",
         "signal": "有效专业对话与原生可见内容表现；不预填业务转化。"
+      },
+      "tone": "seat-ready",
+      "statusNote": "12 月 7 日已完成实名核验与主页更新。#305、#309、#239、#316、#315 均有原生视频回执。",
+      "sampleReceiptCount": 5,
+      "launchBaseline": {
+        "asOf": "2026-12-06",
+        "publishedPosts": 0,
+        "scope": "12月6日入网时登记"
       }
     },
     {
@@ -246,18 +274,18 @@
       "cohort": "expansion",
       "layer": "newsletter",
       "enrolled": true,
-      "status": "enrolled_cold_start",
-      "statusLabel": "专栏已开通 · 0 帖静置",
-      "acceptance": "品牌专栏、泳镜侠头像与方形徽标、英文设置、简介及七项社媒互链已生效。",
-      "nextStep": "准备首篇长文与订阅承接；全网统一留资收口仍为后续规划。",
-      "owner": "AG 扩编统筹 / 各平台运营分工",
-      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusSource": "AG-066 与账号总表",
-      "publishedPosts": 0,
-      "postCountBasis": "AG-066 新增六席冷启动基线",
-      "postCountAsOf": "2026-12-06",
+      "status": "published_evidence",
+      "statusLabel": "品牌专栏已有内容",
+      "acceptance": "五部样本均有品牌专栏文章，文章与视频原帖按各自形式留证。",
+      "nextStep": "使用原品牌专栏和个人主页，按文章记录链接。",
+      "owner": "AG · 海外平台发布中枢",
+      "route": "使用原品牌专栏和个人主页，按文章记录链接。",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusSource": "AG-070、072、074、075",
+      "publishedPosts": null,
+      "postCountBasis": "账号总量待原生观测，五部样本回执单独计数。",
+      "postCountAsOf": null,
       "metricsAsOf": null,
       "metrics": {
         "views": null,
@@ -271,7 +299,15 @@
         "adapt": "专栏为主入口，个人主页作身份入口；订阅与留资按实际上线状态登记。",
         "signal": "文章阅读、已取得的订阅指标与读者回复，记录各自观察日期。"
       },
-      "secondaryUrl": "https://substack.com/@toswimfounder"
+      "secondaryUrl": "https://substack.com/@toswimfounder",
+      "tone": "seat-ready",
+      "statusNote": "五部样本均有品牌专栏文章，文章与视频原帖按各自形式留证。",
+      "sampleReceiptCount": 5,
+      "launchBaseline": {
+        "asOf": "2026-12-06",
+        "publishedPosts": 0,
+        "scope": "12月6日入网时登记"
+      }
     },
     {
       "seat": 11,
@@ -282,18 +318,18 @@
       "cohort": "expansion",
       "layer": "community",
       "enrolled": true,
-      "status": "enrolled_cold_start",
-      "statusLabel": "已入网 · 0 帖静置",
-      "acceptance": "标准泳镜侠头像、英文水运动简介与官网链接已在公开页生效。",
-      "nextStep": "筹备 TOSWIM Water Club 与挑战赛，尚未登记为已开通。",
-      "owner": "AG 扩编统筹 / 各平台运营分工",
-      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusSource": "AG-066 与账号总表",
-      "publishedPosts": 0,
-      "postCountBasis": "AG-066 新增六席冷启动基线",
-      "postCountAsOf": "2026-12-06",
+      "status": "awaiting_sign_in",
+      "statusLabel": "待恢复登录",
+      "acceptance": "已登记 #305、#309、#239 图文原帖。#316 遇到服务暂不可用，12 月 8 日核查显示需要重新登录，#315、#316 两项待补。",
+      "nextStep": "恢复登录并核对原帖后，由 AG 安排缺项。",
+      "owner": "AG · 海外平台发布中枢",
+      "route": "恢复登录并核对原帖后，由 AG 安排缺项。",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusSource": "AG-072、074、075",
+      "publishedPosts": null,
+      "postCountBasis": "账号总量待原生观测，五部样本回执单独计数。",
+      "postCountAsOf": null,
       "metricsAsOf": null,
       "metrics": {
         "views": null,
@@ -304,8 +340,16 @@
         "role": "游泳与铁三的垂类社区",
         "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
         "focus": "围绕真实运动活动与水运动社群逐步建立联系。",
-        "adapt": "活动、俱乐部和挑战赛分别验证；不以规划代替已建成成果。",
+        "adapt": "当前等待恢复登录。过往图文与视频链接分别登记。",
         "signal": "真实活动与社群反馈；未取得的成员、活动和互动指标留空。"
+      },
+      "tone": "seat-attention",
+      "statusNote": "已登记 #305、#309、#239 图文原帖。#316 遇到服务暂不可用，12 月 8 日核查显示需要重新登录，#315、#316 两项待补。",
+      "sampleReceiptCount": 3,
+      "launchBaseline": {
+        "asOf": "2026-12-06",
+        "publishedPosts": 0,
+        "scope": "12月6日入网时登记"
       }
     },
     {
@@ -317,18 +361,18 @@
       "cohort": "expansion",
       "layer": "community",
       "enrolled": true,
-      "status": "enrolled_cold_start",
-      "statusLabel": "已入网 · 0 帖静置",
-      "acceptance": "账号已绑定，标准泳镜侠头像已生效。",
-      "nextStep": "补充头衔与简介；按选题轻量复用有依据的英文精答。",
-      "owner": "AG 扩编统筹 / 各平台运营分工",
-      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusSource": "AG-066 与账号总表",
-      "publishedPosts": 0,
-      "postCountBasis": "AG-066 新增六席冷启动基线",
-      "postCountAsOf": "2026-12-06",
+      "status": "published_evidence",
+      "statusLabel": "已有问答与图文原帖",
+      "acceptance": "五部样本有 Quora 帖子链接。#316 有公开帖，内嵌视频被平台移除。",
+      "nextStep": "长片可用官方封面配已登记的视频链接，回执注明实际呈现形式。",
+      "owner": "AG · 海外平台发布中枢",
+      "route": "长片可用官方封面配已登记的视频链接，回执注明实际呈现形式。",
+      "evidenceDate": "2026-12-08",
+      "evidenceType": "AG 逐项登记",
+      "statusSource": "AG-070、072、074、075",
+      "publishedPosts": null,
+      "postCountBasis": "账号总量待原生观测，五部样本回执单独计数。",
+      "postCountAsOf": null,
       "metricsAsOf": null,
       "metrics": {
         "views": null,
@@ -341,6 +385,14 @@
         "focus": "围绕适合主理人经验的具体问题，提供准确、可读的回答。",
         "adapt": "轻量运营，不占主力视频排期；英译内容保留原事实与适用边界。",
         "signal": "回答阅读、有效追问与可引用内容；不预先宣称搜索效果。"
+      },
+      "tone": "seat-ready",
+      "statusNote": "五部样本有 Quora 帖子链接。#316 有公开帖，内嵌视频被平台移除。",
+      "sampleReceiptCount": 5,
+      "launchBaseline": {
+        "asOf": "2026-12-06",
+        "publishedPosts": 0,
+        "scope": "12月6日入网时登记"
       }
     },
     {
@@ -352,18 +404,18 @@
       "cohort": "expansion",
       "layer": "video",
       "enrolled": true,
-      "status": "enrolled_cold_start",
-      "statusLabel": "公众号已开通 · 0 帖静置",
-      "acceptance": "Public Profile 已免费开通；头像、显示名、英文简介与品牌外链生效，电脑端发布入口已解锁。",
-      "nextStep": "静置期后按口令测试适配作品；已解锁入口不等于已发片。",
-      "owner": "AG 扩编统筹 / 各平台运营分工",
-      "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
-      "evidenceDate": "2026-12-06",
-      "evidenceType": "AG 实测交接",
-      "statusSource": "AG-066 与账号总表",
-      "publishedPosts": 0,
-      "postCountBasis": "AG-066 新增六席冷启动基线",
-      "postCountAsOf": "2026-12-06",
+      "status": "owner_deferred",
+      "statusLabel": "主理人暂缓",
+      "acceptance": "Public Profile 已开通。12 月 7 日主理人决定暂缓，五部样本中尚无 Snapchat 公开原帖回执。",
+      "nextStep": "保留公开添加页，等待主理人决定后续安排。",
+      "owner": "AG · 海外平台发布中枢",
+      "route": "保留公开添加页，等待主理人决定后续安排。",
+      "evidenceDate": "2026-12-07",
+      "evidenceType": "AG 逐项登记",
+      "statusSource": "AG-073",
+      "publishedPosts": null,
+      "postCountBasis": "账号总量待原生观测，五部样本回执单独计数。",
+      "postCountAsOf": null,
       "metricsAsOf": null,
       "metrics": {
         "views": null,
@@ -374,8 +426,16 @@
         "role": "面向年轻读者的竖屏创意",
         "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
         "focus": "用适合平台节奏的作品逐步测试 Spotlight 表达。",
-        "adapt": "保留品牌身份和作品来源，首次发布后单独核验链接与原生状态。",
+        "adapt": "保留公开主页。运营安排等待主理人后续决定。",
         "signal": "原生可见观看、分享与订阅等指标；首帖前保留未知。"
+      },
+      "tone": "seat-paused",
+      "statusNote": "Public Profile 已开通。12 月 7 日主理人决定暂缓，五部样本中尚无 Snapchat 公开原帖回执。",
+      "sampleReceiptCount": 0,
+      "launchBaseline": {
+        "asOf": "2026-12-06",
+        "publishedPosts": 0,
+        "scope": "12月6日入网时登记"
       }
     }
   ],
@@ -391,27 +451,26 @@
       "evidenceDate": "2026-12-06",
       "plan": "待正规海外实体卡（+1 美国或 +852 香港，非虚拟号），按已确认方案养号 3–7 天后再绑定现有 Meta Business Suite 并开通频道。",
       "restriction": "不使用 +86 新号强绑现有商业套件。",
-      "source": "AG-066 / 主理人方案 A"
+      "source": "AG-066 / 主理人方案 A",
+      "reviewedOn": "2026-12-12"
     }
   ],
   "layers": [
     {
-      "name": "视频公域主力",
+      "name": "视频与社交内容",
       "plannedSeats": 10,
-      "activeOriginalSeats": 7,
-      "expansionSeats": 3,
-      "description": "原7席持续原生发布；Threads、LinkedIn、Snapchat 为新增候选，静置或审核通过并获口令后逐步并入。"
+      "description": "原七席与 Threads、LinkedIn、Snapchat。Reddit 当前申诉静默，Snapchat 暂缓。"
     },
     {
-      "name": "长文与邮件订阅",
+      "name": "品牌专栏与邮件订阅",
       "seats": 1,
-      "description": "Substack 专栏已开通；邮件订阅与深度信源为内容建设方向。"
+      "description": "Substack 已有品牌文章和对应链接。"
     },
     {
       "name": "垂类社区与问答",
       "seats": 2,
       "reservedSeats": 1,
-      "description": "Strava 建立水运动社群，Quora 轻量问答；WhatsApp 方案 A 单列预留。"
+      "description": "Strava 有历史图文、当前待恢复登录。Quora 已有公开帖子。WhatsApp 单列为第14席预留。"
     }
   ],
   "history": [
@@ -504,13 +563,1396 @@
         "六平台视频排期、原帖与指标保留原始证据时间；Reddit 按帖子、评论和社区反馈独立记录。",
         "新增 Reddit 不将历史六平台目标扩算为七平台，不自动生成 Reddit 视频队列。"
       ]
+    },
+    {
+      "schemaVersion": "1.0",
+      "updatedOn": "2026-12-06",
+      "title": "主理人泳镜侠 · 海外13席运营规划",
+      "source": {
+        "id": "AG-066",
+        "date": "2026-12-06",
+        "handoffAt": "2026-12-06T04:08:00+08:00",
+        "label": "AG 实测交接与账号总表",
+        "verification": "采用 AG 已完成的验收记录；本站更新不表示重新登录或重新核验社交平台。"
+      },
+      "enrolledCount": 13,
+      "reservedCount": 1,
+      "videoPlatforms": [
+        "x",
+        "instagram",
+        "facebook",
+        "youtube",
+        "pinterest",
+        "tiktok",
+        "reddit"
+      ],
+      "communityPlatforms": [
+        "reddit",
+        "strava",
+        "quora"
+      ],
+      "expansionVideoCandidates": [
+        "threads",
+        "linkedin",
+        "snapchat"
+      ],
+      "accounts": [
+        {
+          "key": "youtube",
+          "label": "YouTube",
+          "handle": "@TOSWIM_Founder",
+          "url": "https://www.youtube.com/@TOSWIM_Founder",
+          "route": "原生 YouTube Studio；Shorts 与横屏作品分别记录。",
+          "owner": "AG · 海外平台发布中枢",
+          "seat": 1,
+          "cohort": "existing",
+          "layer": "video",
+          "status": "native_operational_reported",
+          "statusLabel": "原生发布已入网",
+          "statusSource": "AG-066 与账号总表（2026-12-06）",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+        },
+        {
+          "key": "instagram",
+          "label": "Instagram",
+          "handle": "@toswim_founder",
+          "url": "https://www.instagram.com/toswim_founder/",
+          "route": "原生 Meta Business Suite / Instagram；发布与排期由 AG 海外发布中枢执行。",
+          "owner": "AG · 海外平台发布中枢",
+          "seat": 2,
+          "cohort": "existing",
+          "layer": "video",
+          "status": "native_operational_reported",
+          "statusLabel": "原生发布已入网",
+          "statusSource": "AG-066 与账号总表（2026-12-06）",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+        },
+        {
+          "key": "tiktok",
+          "label": "TikTok",
+          "handle": "@toswim_founder",
+          "url": "https://www.tiktok.com/@toswim_founder",
+          "route": "原生 TikTok Studio；按网页端实际可用预约窗口分批执行。",
+          "owner": "AG · 海外平台发布中枢",
+          "seat": 3,
+          "cohort": "existing",
+          "layer": "video",
+          "status": "native_operational_reported",
+          "statusLabel": "原生发布已入网",
+          "statusSource": "AG-066 与账号总表（2026-12-06）",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+        },
+        {
+          "key": "facebook",
+          "label": "Facebook",
+          "handle": "Mr.TOSWIM 主理人主页",
+          "url": "https://www.facebook.com/profile.php?id=61595471393549",
+          "route": "原生 Meta Business Suite / Facebook Reels；与 Instagram 分别保留回执。",
+          "owner": "AG · 海外平台发布中枢",
+          "seat": 4,
+          "cohort": "existing",
+          "layer": "video",
+          "status": "native_operational_reported",
+          "statusLabel": "原生发布已入网",
+          "statusSource": "AG-066 与账号总表（2026-12-06）",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+        },
+        {
+          "key": "x",
+          "label": "X",
+          "handle": "@TOSWIM_Founder",
+          "url": "https://x.com/TOSWIM_Founder",
+          "route": "原生 X Media Studio；发布与排期由 AG 海外发布中枢执行。",
+          "owner": "AG · 海外平台发布中枢",
+          "seat": 5,
+          "cohort": "existing",
+          "layer": "video",
+          "status": "native_operational_reported",
+          "statusLabel": "原生发布已入网",
+          "statusSource": "AG-066 与账号总表（2026-12-06）",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+        },
+        {
+          "key": "pinterest",
+          "label": "Pinterest",
+          "handle": "@toswim_founder",
+          "url": "https://www.pinterest.com/toswim_founder/",
+          "route": "原生 Pinterest；选帧、排期与公开原帖分别核验。",
+          "owner": "AG · 海外平台发布中枢",
+          "seat": 6,
+          "cohort": "existing",
+          "layer": "video",
+          "status": "native_operational_reported",
+          "statusLabel": "原生发布已入网",
+          "statusSource": "AG-066 与账号总表（2026-12-06）",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusNote": "当前采用原生路径；旧服务商记录与其原日期继续作为历史证据保留。"
+        },
+        {
+          "key": "reddit",
+          "label": "Reddit",
+          "handle": "u/TOSWIM_Founder",
+          "url": "https://www.reddit.com/user/TOSWIM_Founder/",
+          "route": "AG 负责主理人个人主页视频与既有队列；CG 负责社区深度互动和运营策略。",
+          "owner": "AG 主页视频 / CG 社区深度运营",
+          "status": "restored_reported",
+          "statusLabel": "AG 已核实解封恢复",
+          "confirmedOn": "2026-11-22",
+          "statusSource": "AG-064（2026-12-05 12:49）及 AG-066",
+          "metrics": {
+            "posts": null,
+            "comments": null,
+            "karma": null,
+            "substantiveReplies": null
+          },
+          "metricsAsOf": null,
+          "seat": 7,
+          "cohort": "existing",
+          "layer": "video",
+          "evidenceDate": "2026-12-05",
+          "evidenceType": "AG 实测交接",
+          "statusNote": "413 已发通；后续队列由 AG 统管，本站不把计划到点转为已发。",
+          "proofs": [
+            {
+              "url": "https://www.reddit.com/r/u_TOSWIM_Founder/comments/1yd8zwn/deep_skin_bold_black_good_puppies_dark_thorn/",
+              "workId": "413",
+              "reportedPublishedAt": "2026-12-05 12:48 +08:00",
+              "timePrecision": "minute",
+              "source": "AG-064"
+            }
+          ]
+        },
+        {
+          "seat": 8,
+          "key": "threads",
+          "label": "Threads",
+          "handle": "@toswim_founder",
+          "url": "https://www.threads.com/@toswim_founder",
+          "cohort": "expansion",
+          "layer": "video",
+          "enrolled": true,
+          "status": "enrolled_cold_start",
+          "statusLabel": "已入网 · 0 帖静置",
+          "acceptance": "直绑现有 Instagram；泳镜侠头像、显示名、品牌作品站外链已公开生效。",
+          "nextStep": "补充一句英文个性签名；新号静置后按口令接入。",
+          "owner": "AG 扩编统筹 / 各平台运营分工",
+          "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusSource": "AG-066 与账号总表",
+          "publishedPosts": 0,
+          "postCountBasis": "AG-066 新增六席冷启动基线",
+          "postCountAsOf": "2026-12-06",
+          "metricsAsOf": null,
+          "metrics": {
+            "views": null,
+            "followers": null,
+            "engagement": null
+          },
+          "role": {
+            "role": "及时观点与短内容交流",
+            "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+            "focus": "主理人短观察、话题讨论与适合社区的作品说明。",
+            "adapt": "沿用品牌身份，围绕具体话题组织短文；外链用途按实际需求核对。",
+            "signal": "回复质量、原生可见浏览与主页访问；未采集值留空。"
+          }
+        },
+        {
+          "seat": 9,
+          "key": "linkedin",
+          "label": "LinkedIn",
+          "handle": "游东仰",
+          "url": "https://www.linkedin.com/in/%E4%B8%9C%E4%BB%B0-%E6%B8%B8-0376b0454/",
+          "cohort": "expansion",
+          "layer": "video",
+          "enrolled": true,
+          "status": "identity_review_pending",
+          "statusLabel": "实名审核中 · 0 帖",
+          "acceptance": "账号已建立并提交官方身份认证；英文 About 已写入。",
+          "nextStep": "等待审核通过，再完善头像、横幅、Headline、英文短链和公司页。",
+          "owner": "AG 扩编统筹 / 各平台运营分工",
+          "route": "实名审核中，等待官方审核结果；审核期间不进行自动化操作。",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusSource": "AG-066 与账号总表",
+          "publishedPosts": 0,
+          "postCountBasis": "AG-066 新增六席冷启动基线",
+          "postCountAsOf": "2026-12-06",
+          "metricsAsOf": null,
+          "metrics": {
+            "views": null,
+            "followers": null,
+            "engagement": null
+          },
+          "role": {
+            "role": "专业身份与商业交流",
+            "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+            "focus": "以有依据的产品、品牌与经营观察建立专业表达。",
+            "adapt": "实名审核期间零自动化触碰；计划短链与公司页不能写成已开通。",
+            "signal": "有效专业对话与原生可见内容表现；不预填业务转化。"
+          }
+        },
+        {
+          "seat": 10,
+          "key": "substack",
+          "label": "Substack",
+          "handle": "@toswimfounder",
+          "url": "https://toswim.substack.com/",
+          "cohort": "expansion",
+          "layer": "newsletter",
+          "enrolled": true,
+          "status": "enrolled_cold_start",
+          "statusLabel": "专栏已开通 · 0 帖静置",
+          "acceptance": "品牌专栏、泳镜侠头像与方形徽标、英文设置、简介及七项社媒互链已生效。",
+          "nextStep": "准备首篇长文与订阅承接；全网统一留资收口仍为后续规划。",
+          "owner": "AG 扩编统筹 / 各平台运营分工",
+          "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusSource": "AG-066 与账号总表",
+          "publishedPosts": 0,
+          "postCountBasis": "AG-066 新增六席冷启动基线",
+          "postCountAsOf": "2026-12-06",
+          "metricsAsOf": null,
+          "metrics": {
+            "views": null,
+            "followers": null,
+            "engagement": null
+          },
+          "role": {
+            "role": "长文、邮件订阅与深度信源",
+            "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+            "focus": "以主理人长文沉淀产品判断、品牌经验与可引用内容。",
+            "adapt": "专栏为主入口，个人主页作身份入口；订阅与留资按实际上线状态登记。",
+            "signal": "文章阅读、已取得的订阅指标与读者回复，记录各自观察日期。"
+          },
+          "secondaryUrl": "https://substack.com/@toswimfounder"
+        },
+        {
+          "seat": 11,
+          "key": "strava",
+          "label": "Strava",
+          "handle": "dongyang_you",
+          "url": "https://www.strava.com/athletes/dongyang_you",
+          "cohort": "expansion",
+          "layer": "community",
+          "enrolled": true,
+          "status": "enrolled_cold_start",
+          "statusLabel": "已入网 · 0 帖静置",
+          "acceptance": "标准泳镜侠头像、英文水运动简介与官网链接已在公开页生效。",
+          "nextStep": "筹备 TOSWIM Water Club 与挑战赛，尚未登记为已开通。",
+          "owner": "AG 扩编统筹 / 各平台运营分工",
+          "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusSource": "AG-066 与账号总表",
+          "publishedPosts": 0,
+          "postCountBasis": "AG-066 新增六席冷启动基线",
+          "postCountAsOf": "2026-12-06",
+          "metricsAsOf": null,
+          "metrics": {
+            "views": null,
+            "followers": null,
+            "engagement": null
+          },
+          "role": {
+            "role": "游泳与铁三的垂类社区",
+            "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+            "focus": "围绕真实运动活动与水运动社群逐步建立联系。",
+            "adapt": "活动、俱乐部和挑战赛分别验证；不以规划代替已建成成果。",
+            "signal": "真实活动与社群反馈；未取得的成员、活动和互动指标留空。"
+          }
+        },
+        {
+          "seat": 12,
+          "key": "quora",
+          "label": "Quora",
+          "handle": "Dongyang-You",
+          "url": "https://www.quora.com/profile/Dongyang-You",
+          "cohort": "expansion",
+          "layer": "community",
+          "enrolled": true,
+          "status": "enrolled_cold_start",
+          "statusLabel": "已入网 · 0 帖静置",
+          "acceptance": "账号已绑定，标准泳镜侠头像已生效。",
+          "nextStep": "补充头衔与简介；按选题轻量复用有依据的英文精答。",
+          "owner": "AG 扩编统筹 / 各平台运营分工",
+          "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusSource": "AG-066 与账号总表",
+          "publishedPosts": 0,
+          "postCountBasis": "AG-066 新增六席冷启动基线",
+          "postCountAsOf": "2026-12-06",
+          "metricsAsOf": null,
+          "metrics": {
+            "views": null,
+            "followers": null,
+            "engagement": null
+          },
+          "role": {
+            "role": "轻量英文问答与搜索辅助",
+            "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+            "focus": "围绕适合主理人经验的具体问题，提供准确、可读的回答。",
+            "adapt": "轻量运营，不占主力视频排期；英译内容保留原事实与适用边界。",
+            "signal": "回答阅读、有效追问与可引用内容；不预先宣称搜索效果。"
+          }
+        },
+        {
+          "seat": 13,
+          "key": "snapchat",
+          "label": "Snapchat",
+          "handle": "mr.toswim",
+          "url": "https://www.snapchat.com/add/mr.toswim",
+          "cohort": "expansion",
+          "layer": "video",
+          "enrolled": true,
+          "status": "enrolled_cold_start",
+          "statusLabel": "公众号已开通 · 0 帖静置",
+          "acceptance": "Public Profile 已免费开通；头像、显示名、英文简介与品牌外链生效，电脑端发布入口已解锁。",
+          "nextStep": "静置期后按口令测试适配作品；已解锁入口不等于已发片。",
+          "owner": "AG 扩编统筹 / 各平台运营分工",
+          "route": "已入网；按新号静置安排和主理人后续口令逐步接入。",
+          "evidenceDate": "2026-12-06",
+          "evidenceType": "AG 实测交接",
+          "statusSource": "AG-066 与账号总表",
+          "publishedPosts": 0,
+          "postCountBasis": "AG-066 新增六席冷启动基线",
+          "postCountAsOf": "2026-12-06",
+          "metricsAsOf": null,
+          "metrics": {
+            "views": null,
+            "followers": null,
+            "engagement": null
+          },
+          "role": {
+            "role": "面向年轻读者的竖屏创意",
+            "audience": "面向相关海外社群；具体细分受众与增长效果仍待真实运营检验。",
+            "focus": "用适合平台节奏的作品逐步测试 Spotlight 表达。",
+            "adapt": "保留品牌身份和作品来源，首次发布后单独核验链接与原生状态。",
+            "signal": "原生可见观看、分享与订阅等指标；首帖前保留未知。"
+          }
+        }
+      ],
+      "reserved": [
+        {
+          "seat": 14,
+          "key": "whatsapp",
+          "label": "WhatsApp Business & Channel",
+          "enrolled": false,
+          "url": null,
+          "status": "reserved_plan_a",
+          "statusLabel": "方案 A 预留 · 未开通",
+          "evidenceDate": "2026-12-06",
+          "plan": "待正规海外实体卡（+1 美国或 +852 香港，非虚拟号），按已确认方案养号 3–7 天后再绑定现有 Meta Business Suite 并开通频道。",
+          "restriction": "不使用 +86 新号强绑现有商业套件。",
+          "source": "AG-066 / 主理人方案 A"
+        }
+      ],
+      "layers": [
+        {
+          "name": "视频公域主力",
+          "plannedSeats": 10,
+          "activeOriginalSeats": 7,
+          "expansionSeats": 3,
+          "description": "原7席持续原生发布；Threads、LinkedIn、Snapchat 为新增候选，静置或审核通过并获口令后逐步并入。"
+        },
+        {
+          "name": "长文与邮件订阅",
+          "seats": 1,
+          "description": "Substack 专栏已开通；邮件订阅与深度信源为内容建设方向。"
+        },
+        {
+          "name": "垂类社区与问答",
+          "seats": 2,
+          "reservedSeats": 1,
+          "description": "Strava 建立水运动社群，Quora 轻量问答；WhatsApp 方案 A 单列预留。"
+        }
+      ],
+      "notes": [
+        "13席已入网含LinkedIn实名审核中，不等于13席全部可发布。",
+        "新6席0帖为AG-066交接基线，帖子计数时间为2026-12-06；本站不把静置期自动倒计时为放行。",
+        "原7席各自历史证据和日期保留；现存11月视频周表仍按原6平台分母展示。",
+        "WhatsApp没有真实公开URL，不能计入已入网13席。",
+        "Metricool于2026-12-03退役；旧服务商指标作为带日期的历史记录保留。"
+      ]
     }
   ],
   "notes": [
-    "13席已入网含LinkedIn实名审核中，不等于13席全部可发布。",
-    "新6席0帖为AG-066交接基线，帖子计数时间为2026-12-06；本站不把静置期自动倒计时为放行。",
-    "原7席各自历史证据和日期保留；现存11月视频周表仍按原6平台分母展示。",
-    "WhatsApp没有真实公开URL，不能计入已入网13席。",
-    "Metricool于2026-12-03退役；旧服务商指标作为带日期的历史记录保留。"
+    "13席已入网，WhatsApp第14席按方案A预留。",
+    "截至12月8日，五部作品在12个不同平台有过公开原帖回执。最近一次全席样本为作品315的10/13席。",
+    "Reddit处于申诉静默期，Strava待恢复登录，Snapchat暂缓。",
+    "每日在售产品品宣安排在第四时段。预约、执行与原帖核验分别登记。",
+    "11月历史周表保留6平台分母。",
+    "十席用于视频与社交内容规划，其中 Reddit 当前静默，Snapchat 暂缓。"
+  ],
+  "operations": {
+    "reviewDate": "2026-12-12",
+    "proofWorks": [
+      {
+        "id": "305",
+        "title": "游泳简史",
+        "asOf": "2026-12-07T07:01+08:00",
+        "receipts": [
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/shorts/6nMtHH_qj1s",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:30:52.663Z"
+          },
+          {
+            "platform": "instagram",
+            "url": "https://www.instagram.com/reel/Dgll1dzlePG/",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:43:34.674Z"
+          },
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/reel/29431978329745424/",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:43:26.828Z"
+          },
+          {
+            "platform": "x",
+            "url": "https://x.com/TOSWIM_Founder/status/2129373945845711109",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:35:00.222Z"
+          },
+          {
+            "platform": "tiktok",
+            "url": "https://www.tiktok.com/@toswim_founder/video/7715982583724625183",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:33:46.631Z"
+          },
+          {
+            "platform": "pinterest",
+            "url": "https://www.pinterest.com/pin/1087830485032803057/",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:31:57.517Z"
+          },
+          {
+            "platform": "reddit",
+            "url": "https://www.reddit.com/r/u_TOSWIM_Founder/comments/1ydwu3a/one_lesson_a_brief_history_of_learning_to_swim/",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070"
+          },
+          {
+            "platform": "threads",
+            "url": "https://www.threads.com/@toswim_founder/post/DglnYo7AQp0",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:56:02.304Z"
+          },
+          {
+            "platform": "linkedin",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535476696846643200/",
+            "recordedAt": "2026-12-07T07:01+08:00",
+            "source": "AG-073",
+            "nativeTimestamp": "2026-12-06T22:54:38.603Z"
+          },
+          {
+            "platform": "substack",
+            "url": "https://toswim.substack.com/p/one-lesson-a-brief-history-of-learning",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:54:25.628Z"
+          },
+          {
+            "platform": "strava",
+            "url": "https://www.strava.com/athletes/433509639/posts/51015252",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:49:22.463Z"
+          },
+          {
+            "platform": "quora",
+            "url": "https://www.quora.com/profile/Dongyang-You/ONE-LESSON-A-Brief-History-of-Learning-to-Swim-TOSWIM-On-three-I-let-go-Have-you-ever-heard-that-promise-in-the",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:40:43.720Z"
+          }
+        ],
+        "note": "Reddit 链接为 12 月 6 日留下的历史回执。账号后续申诉期间没有重新验证该帖的可见性。"
+      },
+      {
+        "id": "309",
+        "title": "超写实游泳简史",
+        "asOf": "2026-12-07T07:01+08:00",
+        "receipts": [
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/shorts/lawHypFTXSw",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:58:59.099Z"
+          },
+          {
+            "platform": "instagram",
+            "url": "https://www.instagram.com/reel/DgloGNliuG1/",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T01:03:17.732Z"
+          },
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/reel/2252474148693464/",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T01:03:09.488Z"
+          },
+          {
+            "platform": "x",
+            "url": "https://x.com/TOSWIM_Founder/status/2129384231545794571",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T01:15:49.338Z"
+          },
+          {
+            "platform": "tiktok",
+            "url": "https://www.tiktok.com/@toswim_founder/video/7715990633730608398",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T01:04:52.085Z"
+          },
+          {
+            "platform": "pinterest",
+            "url": "https://www.pinterest.com/pin/1087830485032804110/",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T00:59:58.541Z"
+          },
+          {
+            "platform": "reddit",
+            "url": "https://www.reddit.com/r/u_TOSWIM_Founder/comments/1ye12kd/one_lesson_cinematic_edition_who_let_go_the_day/",
+            "recordedAt": "2026-12-06T21:16+08:00",
+            "source": "AG-071"
+          },
+          {
+            "platform": "threads",
+            "url": "https://www.threads.com/@toswim_founder/post/DglpJ_qgYVy",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T01:12:05.870Z"
+          },
+          {
+            "platform": "linkedin",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535477457412435968/",
+            "recordedAt": "2026-12-07T07:01+08:00",
+            "source": "AG-073",
+            "nativeTimestamp": "2026-12-06T22:58:12.423Z"
+          },
+          {
+            "platform": "substack",
+            "url": "https://toswim.substack.com/p/one-lesson-cinematic-edition-who",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T01:12:41.145Z"
+          },
+          {
+            "platform": "strava",
+            "url": "https://www.strava.com/athletes/433509639/posts/51015548",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T01:12:57.497Z"
+          },
+          {
+            "platform": "quora",
+            "url": "https://www.quora.com/profile/Dongyang-You/ONE-LESSON-Cinematic-Edition-Who-Let-Go-the-Day-You-Swam-TOSWIM-Lesson-seven-in-the-pool-On-three-I-let-go-B",
+            "recordedAt": "2026-12-06T09:22+08:00",
+            "source": "AG-070",
+            "nativeTimestamp": "2026-12-06T01:16:30.631Z"
+          }
+        ],
+        "note": "Reddit 链接为 12 月 6 日留下的历史回执。账号后续申诉期间没有重新验证该帖的可见性。"
+      },
+      {
+        "id": "239",
+        "title": "超写实泳衣简史",
+        "asOf": "2026-12-07T07:01+08:00",
+        "receipts": [
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/shorts/U3gyAmKhfUA",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072"
+          },
+          {
+            "platform": "instagram",
+            "url": "https://www.instagram.com/reel/DfAy5O6gk7L/",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072"
+          },
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/reel/1858878451893002",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072"
+          },
+          {
+            "platform": "x",
+            "url": "https://x.com/TOSWIM_Founder/status/2115192538248454575",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072"
+          },
+          {
+            "platform": "tiktok",
+            "url": "https://www.tiktok.com/@toswim_founder/video/7701458743849995551",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072"
+          },
+          {
+            "platform": "pinterest",
+            "url": "https://www.pinterest.com/pin/1087830485029571975/",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072"
+          },
+          {
+            "platform": "threads",
+            "url": "https://www.threads.com/@toswim_founder/post/Dgn5k4agQ_a",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072",
+            "nativeTimestamp": "2026-12-06T22:13:31.623Z"
+          },
+          {
+            "platform": "linkedin",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535478308814196736/",
+            "recordedAt": "2026-12-07T07:01+08:00",
+            "source": "AG-073",
+            "nativeTimestamp": "2026-12-06T23:00:50.529Z"
+          },
+          {
+            "platform": "substack",
+            "url": "https://toswim.substack.com/p/one-reason-real-a-brief-history-of",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072",
+            "nativeTimestamp": "2026-12-06T22:07:39.842Z"
+          },
+          {
+            "platform": "strava",
+            "url": "https://www.strava.com/athletes/433509639/posts/51036443",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072",
+            "nativeTimestamp": "2026-12-06T22:12:36.485Z"
+          },
+          {
+            "platform": "quora",
+            "url": "https://www.quora.com/profile/Dongyang-You/ONE-REASON-REAL-A-Brief-History-of-Swimwear-Why-It-Was-Never-Just-Less-and-Less-TOSWIM-In-1922-beach-inspectors",
+            "recordedAt": "2026-12-07T06:20+08:00",
+            "source": "AG-072",
+            "nativeTimestamp": "2026-12-06T22:09:14.952Z"
+          }
+        ],
+        "note": "原六平台于 10 月 28 日发布，12 月 7 日复查在架。其余五席在 12 月 7 日补齐。"
+      },
+      {
+        "id": "316",
+        "title": "超写实泳镜简史",
+        "asOf": "2026-12-07T07:44+08:00",
+        "receipts": [
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/shorts/dj2dB0IT2Zc",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:11:03.831Z"
+          },
+          {
+            "platform": "instagram",
+            "url": "https://www.instagram.com/reel/DgoA1g-mZvJ/",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:18:11.969Z"
+          },
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/reel/1194976703195025/",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:18:04.349Z"
+          },
+          {
+            "platform": "x",
+            "url": "https://x.com/TOSWIM_Founder/status/2129717720388121057",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:20:59.866Z"
+          },
+          {
+            "platform": "tiktok",
+            "url": "https://www.tiktok.com/@toswim_founder/video/7716334744031530270",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:20:07.982Z"
+          },
+          {
+            "platform": "pinterest",
+            "url": "https://www.pinterest.com/pin/1087830485032880059/",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:14:19.298Z"
+          },
+          {
+            "platform": "threads",
+            "url": "https://www.threads.com/@toswim_founder/post/DgoCgcgAS9t",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:31:38.530Z"
+          },
+          {
+            "platform": "linkedin",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535487810443821056/",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:38:25.852Z"
+          },
+          {
+            "platform": "substack",
+            "url": "https://toswim.substack.com/p/one-fork-two-thousand-years-of-seeing",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:25:09.352Z"
+          },
+          {
+            "platform": "quora",
+            "url": "https://www.quora.com/profile/Dongyang-You/ONE-FORK-Two-Thousand-Years-of-Seeing-Clearly-Underwater-TOSWIM-Over-a-century-ago-fishing-villages-in-Mie-Japan-b",
+            "recordedAt": "2026-12-07T07:44+08:00",
+            "source": "AG-074",
+            "nativeTimestamp": "2026-12-06T23:27:43.156Z"
+          }
+        ],
+        "note": "Quora 有公开原帖，内嵌视频在交接时已被平台移除。Strava、Reddit、Snapchat 未计入本片十席。"
+      },
+      {
+        "id": "315",
+        "title": "超写实泳帽简史",
+        "asOf": "2026-12-08T02:03+08:00",
+        "receipts": [
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/shorts/NpLtnmhoVVw",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T17:21:24.853Z"
+          },
+          {
+            "platform": "instagram",
+            "url": "https://www.instagram.com/reel/DgqAUTBEvU2/",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T17:51:52.388Z"
+          },
+          {
+            "platform": "facebook",
+            "url": "https://www.facebook.com/reel/1141144048717946/",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T17:51:44.520Z"
+          },
+          {
+            "platform": "x",
+            "url": "https://x.com/TOSWIM_Founder/status/2129994344048513122",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T17:40:12.103Z"
+          },
+          {
+            "platform": "tiktok",
+            "url": "https://www.tiktok.com/@toswim_founder/video/7716621749797834015",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T17:54:09.487Z"
+          },
+          {
+            "platform": "pinterest",
+            "url": "https://www.pinterest.com/pin/1087830485032937734/",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T18:02:57.558Z"
+          },
+          {
+            "platform": "threads",
+            "url": "https://www.threads.com/@toswim_founder/post/Dgp_MhogUk9",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T17:42:17.652Z"
+          },
+          {
+            "platform": "linkedin",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535761165151547392/",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T17:44:40.671Z"
+          },
+          {
+            "platform": "substack",
+            "url": "https://toswim.substack.com/p/one-crown-two-hundred-years-of-the",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T17:45:17.769Z"
+          },
+          {
+            "platform": "quora",
+            "url": "https://www.quora.com/profile/Dongyang-You/ONE-CROWN-Two-Hundred-Years-of-the-Swim-Cap-TOSWIM-Put-on-a-swim-cap-before-diving-in-yet-across-two-hundred-years",
+            "recordedAt": "2026-12-08T02:03+08:00",
+            "source": "AG-075",
+            "nativeTimestamp": "2026-12-07T17:45:52.239Z"
+          }
+        ]
+      }
+    ],
+    "calendar": [
+      {
+        "film": "417",
+        "title": "双镜穿越",
+        "est": "2026-12-05 08:00",
+        "beijing": "2026-12-05 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "418",
+        "title": "双镜穿越",
+        "est": "2026-12-05 12:00",
+        "beijing": "2026-12-06 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "419",
+        "title": "双镜穿越",
+        "est": "2026-12-05 21:00",
+        "beijing": "2026-12-06 10:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "423",
+        "title": "双镜穿越",
+        "est": "2026-12-06 08:00",
+        "beijing": "2026-12-06 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "424",
+        "title": "双镜穿越",
+        "est": "2026-12-06 12:00",
+        "beijing": "2026-12-07 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "436",
+        "title": "双镜穿越",
+        "est": "2026-12-06 21:00",
+        "beijing": "2026-12-07 10:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "438",
+        "title": "双镜穿越",
+        "est": "2026-12-07 08:00",
+        "beijing": "2026-12-07 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "442",
+        "title": "双镜穿越",
+        "est": "2026-12-07 12:00",
+        "beijing": "2026-12-08 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "443",
+        "title": "双镜穿越",
+        "est": "2026-12-07 21:00",
+        "beijing": "2026-12-08 10:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "444",
+        "title": "双镜穿越",
+        "est": "2026-12-08 08:00",
+        "beijing": "2026-12-08 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "445",
+        "title": "双镜穿越",
+        "est": "2026-12-08 12:00",
+        "beijing": "2026-12-09 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "446",
+        "title": "双镜穿越",
+        "est": "2026-12-08 21:00",
+        "beijing": "2026-12-09 10:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "447",
+        "title": "双镜穿越",
+        "est": "2026-12-09 08:00",
+        "beijing": "2026-12-09 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "410",
+        "title": "去游泳",
+        "est": "2026-12-09 12:00",
+        "beijing": "2026-12-10 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "409",
+        "title": "去游泳",
+        "est": "2026-12-09 21:00",
+        "beijing": "2026-12-10 10:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "399",
+        "title": "世界披甲",
+        "est": "2026-12-10 08:00",
+        "beijing": "2026-12-10 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "400",
+        "title": "五色赴场",
+        "est": "2026-12-10 12:00",
+        "beijing": "2026-12-11 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "461",
+        "title": "水岸男装四变",
+        "est": "2026-12-10 16:30",
+        "beijing": "2026-12-11 05:30",
+        "lane": "品宣带货",
+        "status": "dispatchFailed",
+        "label": "海外预约、即时发布执行失败",
+        "runAt": "2026-12-10T21:30:05+08:00"
+      },
+      {
+        "film": "401",
+        "title": "第四泳道",
+        "est": "2026-12-10 21:00",
+        "beijing": "2026-12-11 10:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "405",
+        "title": "百国之海",
+        "est": "2026-12-11 08:00",
+        "beijing": "2026-12-11 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "331",
+        "title": "水写山海",
+        "est": "2026-12-11 12:00",
+        "beijing": "2026-12-12 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "462",
+        "title": "冬日暖池出浴",
+        "est": "2026-12-11 16:30",
+        "beijing": "2026-12-12 05:30",
+        "lane": "品宣带货",
+        "status": "dispatchFailed",
+        "label": "海外预约、即时发布执行失败",
+        "runAt": "2026-12-11T21:30:05+08:00"
+      },
+      {
+        "film": "352",
+        "title": "天生泳者",
+        "est": "2026-12-11 21:00",
+        "beijing": "2026-12-12 10:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "357",
+        "title": "云游",
+        "est": "2026-12-12 08:00",
+        "beijing": "2026-12-12 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "358",
+        "title": "水润万木",
+        "est": "2026-12-12 12:00",
+        "beijing": "2026-12-13 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "463",
+        "title": "极简泳包美学",
+        "est": "2026-12-12 16:30",
+        "beijing": "2026-12-13 05:30",
+        "lane": "品宣带货",
+        "status": "approvedPlan",
+        "label": "已过审列入周计划，待海外执行回执"
+      },
+      {
+        "film": "374",
+        "title": "超写实精卫填海",
+        "est": "2026-12-12 21:00",
+        "beijing": "2026-12-13 10:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "376",
+        "title": "超写实盲人摸象",
+        "est": "2026-12-13 08:00",
+        "beijing": "2026-12-13 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "395",
+        "title": "原海极光",
+        "est": "2026-12-13 12:00",
+        "beijing": "2026-12-14 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "464",
+        "title": "蔚蓝水生活",
+        "est": "2026-12-13 16:30",
+        "beijing": "2026-12-14 05:30",
+        "lane": "品宣带货",
+        "status": "approvedPlan",
+        "label": "已过审列入周计划，待海外执行回执"
+      },
+      {
+        "film": "396",
+        "title": "流金岁月",
+        "est": "2026-12-13 21:00",
+        "beijing": "2026-12-14 10:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "351",
+        "title": "红毯快门",
+        "est": "2026-12-14 08:00",
+        "beijing": "2026-12-14 21:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "392",
+        "title": "荆影看台",
+        "est": "2026-12-14 12:00",
+        "beijing": "2026-12-15 01:00",
+        "lane": "追平",
+        "status": "scheduledSix",
+        "label": "六平台已接受预约"
+      },
+      {
+        "film": "465",
+        "title": "水光六连变",
+        "est": "2026-12-14 16:30",
+        "beijing": "2026-12-15 05:30",
+        "lane": "品宣带货",
+        "status": "approvedPlan",
+        "label": "已过审列入周计划，待海外执行回执"
+      },
+      {
+        "film": "393",
+        "title": "看台映海",
+        "est": "2026-12-14 21:00",
+        "beijing": "2026-12-15 10:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "359",
+        "title": "看台白描",
+        "est": "2026-12-15 08:00",
+        "beijing": "2026-12-15 21:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "341",
+        "title": "看台飞吻",
+        "est": "2026-12-15 12:00",
+        "beijing": "2026-12-16 01:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "466",
+        "title": "光学水界",
+        "est": "2026-12-15 16:30",
+        "beijing": "2026-12-16 05:30",
+        "lane": "品宣带货",
+        "status": "approvedPlan",
+        "label": "已过审列入周计划，待海外执行回执"
+      },
+      {
+        "film": "342",
+        "title": "逐光入场",
+        "est": "2026-12-15 21:00",
+        "beijing": "2026-12-16 10:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "344",
+        "title": "展厅一嘘",
+        "est": "2026-12-16 08:00",
+        "beijing": "2026-12-16 21:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "345",
+        "title": "看台一瞬",
+        "est": "2026-12-16 12:00",
+        "beijing": "2026-12-17 01:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "467",
+        "title": "晴海六变度假",
+        "est": "2026-12-16 16:30",
+        "beijing": "2026-12-17 05:30",
+        "lane": "品宣带货",
+        "status": "approvedPlan",
+        "label": "已过审列入周计划，待海外执行回执"
+      },
+      {
+        "film": "348",
+        "title": "看台浅笑",
+        "est": "2026-12-16 21:00",
+        "beijing": "2026-12-17 10:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "349",
+        "title": "喷泉响指",
+        "est": "2026-12-17 08:00",
+        "beijing": "2026-12-17 21:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "305",
+        "title": "游泳简史",
+        "est": "2026-12-17 12:00",
+        "beijing": "2026-12-18 01:00",
+        "lane": "追平",
+        "status": "early",
+        "label": "已提前实发，旧时段已调整"
+      },
+      {
+        "film": "306",
+        "title": "掌心换装秀",
+        "est": "2026-12-17 21:00",
+        "beijing": "2026-12-18 10:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "307",
+        "title": "掌心换装秀",
+        "est": "2026-12-18 08:00",
+        "beijing": "2026-12-18 21:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "308",
+        "title": "原海极光",
+        "est": "2026-12-18 12:00",
+        "beijing": "2026-12-19 01:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "309",
+        "title": "超写实游泳简史",
+        "est": "2026-12-18 21:00",
+        "beijing": "2026-12-19 10:00",
+        "lane": "追平",
+        "status": "early",
+        "label": "已提前实发，旧时段已调整"
+      },
+      {
+        "film": "310",
+        "title": "蓝白薄荷",
+        "est": "2026-12-19 08:00",
+        "beijing": "2026-12-19 21:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "311",
+        "title": "紫夜星光",
+        "est": "2026-12-19 12:00",
+        "beijing": "2026-12-20 01:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "312",
+        "title": "夏日冰蓝",
+        "est": "2026-12-19 21:00",
+        "beijing": "2026-12-20 10:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "313",
+        "title": "超写实游泳救生简史",
+        "est": "2026-12-20 08:00",
+        "beijing": "2026-12-20 21:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "314",
+        "title": "超写实卧薪尝胆",
+        "est": "2026-12-20 12:00",
+        "beijing": "2026-12-21 01:00",
+        "lane": "追平",
+        "status": "tiktokPending",
+        "label": "五平台已接受，TikTok 待回执"
+      },
+      {
+        "film": "315",
+        "title": "超写实泳帽简史",
+        "est": "2026-12-20 21:00",
+        "beijing": "2026-12-21 10:00",
+        "lane": "追平",
+        "status": "early",
+        "label": "已提前实发，旧时段已调整"
+      },
+      {
+        "film": "316",
+        "title": "超写实泳镜简史",
+        "est": "2026-12-21 08:00",
+        "beijing": "2026-12-21 21:00",
+        "lane": "追平",
+        "status": "early",
+        "label": "已提前实发，旧时段已调整"
+      }
+    ],
+    "samplePlatformCounts": {
+      "youtube": 5,
+      "instagram": 5,
+      "facebook": 5,
+      "x": 5,
+      "tiktok": 5,
+      "pinterest": 5,
+      "reddit": 2,
+      "threads": 5,
+      "linkedin": 5,
+      "substack": 5,
+      "strava": 3,
+      "quora": 5
+    },
+    "timeZone": "EST（UTC−5）／北京时间（UTC＋8）",
+    "proofWindow": "2026-12-06/2026-12-08",
+    "briefAsOf": "2026-12-12T07:48:13+08:00"
+  },
+  "plannedVideoRolePlatforms": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "facebook",
+    "x",
+    "pinterest",
+    "reddit",
+    "threads",
+    "linkedin",
+    "snapchat"
   ]
 }
