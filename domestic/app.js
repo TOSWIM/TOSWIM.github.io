@@ -93,6 +93,17 @@ function recordedCount(platform) {
   return Number.isFinite(platform.count) ? `${platform.count.toLocaleString('zh-CN')} ${platform.unit}` : '见回执';
 }
 
+function receiptRows(platforms) {
+  return platforms.map(platform => {
+    const status = platform.status
+      ? `<span class="receipt-status${platform.status.includes('审核中') ? ' pending' : ''}">${esc(platform.status)}</span>`
+      : '';
+    const link = externalLink(platform.workUrl, platform.workLinkLabel || '查看作品', 'platform-proof');
+    return `<tr><th scope="row">${esc(platform.label)}</th><td>${esc(recordedCount(platform))}</td>
+      <td>${status}${esc(platform.evidence)} ${link}</td></tr>`;
+  }).join('');
+}
+
 function renderCurrentOperations() {
   const ops = DATA.currentOperations;
   $('#batch-title').textContent = ops.batch.title;
@@ -102,14 +113,30 @@ function renderCurrentOperations() {
   $('#directory-date').textContent = '运营口径 · ' + ops.asOf;
   $('#batch-summary').textContent = ops.batch.summary;
   $('#batch-platform-note').textContent = ops.batch.platformNote;
-  $('#closed-works').textContent = `已记入十五平台台账的作品号：${ops.batch.closedWorks.map(id => '#' + id).join('、')}。`;
-  $('#checkpoint-platforms').innerHTML = ops.standardPlatforms.map(platform => `<tr>
-    <th scope="row">${esc(platform.label)}</th><td>${esc(recordedCount(platform))}</td><td>${esc(platform.evidence)}</td>
-   </tr>`).join('');
+  $('#checkpoint-caption').textContent = `#${ops.workId} 提交后的平台记录数与作品状态`;
+  const registered = ops.batch.closedWorks;
+  $('#registered-works').textContent = `截至 ${ops.evidenceDate}，总台账列入 all15 批次的作品共 ${registered.length} 部：${registered.map(id => '#' + id).join('、')}。各批次包含提交、审核和待补发等不同状态。`;
+  $('#batch-notes').innerHTML = (ops.recentNotes || []).map(note => `<div>
+    <dt><time datetime="${esc(note.date)}">${esc(note.date)}</time> · #${esc(note.workId)}《${esc(note.title)}》</dt>
+    <dd>${esc(note.detail)}</dd></div>`).join('');
+  $('#checkpoint-platforms').innerHTML = receiptRows(ops.standardPlatforms);
+  const previous = DATA.previousCheckpoint;
+  $('#checkpoint-447').hidden = !previous;
+  if (previous) {
+    $('#previous-title').textContent = previous.batch.title;
+    $('#previous-summary').textContent = previous.batch.summary;
+    $('#previous-note').textContent = previous.batch.platformNote;
+    $('#previous-platforms').innerHTML = receiptRows(previous.standardPlatforms);
+  }
   $('#other-channels').innerHTML = ops.otherChannels.map(channel => `<div>
     <dt>${esc(channel.label)}</dt><dd><strong>${esc(channel.status)}</strong><p>${esc(channel.note)}</p></dd>
    </div>`).join('');
   $('#geo-platforms').innerHTML = ops.geoPlatforms.map(label => `<li>${esc(label)}</li>`).join('');
+  $('.geo-pending').hidden = !ops.pausedGeo;
+  if (ops.pausedGeo) {
+    $('#geo-pending-title').textContent = ops.pausedGeo.label + ' · ' + ops.pausedGeo.status;
+    $('#geo-pending-note').textContent = ops.pausedGeo.detail;
+  }
   $('#xhs-collections').innerHTML = ops.collectionDetails.map(item => `<li>
     <small>${esc(item.key)}</small><div><strong>${externalLink(item.url, item.name, 'collection-link')}</strong><p>${esc(item.brief)}</p></div></li>`).join('');
   $('#xhs-note').textContent = '每篇笔记只归入一个主题合集。' + ops.collectionNote;
@@ -152,6 +179,7 @@ function selectPlatform(key) {
   if (archived && roles) {
     archive = `<details class="platform-history"><summary>11 月 1 日账号与运营记录</summary>
       <p>${esc(archived.handle)} · 当时基数 ${esc(archived.baselineCount)} ${esc(archived.unit)}。</p>
+      ${platform.boundShop ? `<p><strong>12 月 10 日账号复核</strong>　内容号「${esc(profileName)}」绑定「${esc(platform.boundShop)}」。</p>` : ''}
       <p>${esc(archived.coverRule)}；${esc(archived.collectionSupport)}。</p>
       <p>${esc(roles.role)}。${esc(roles.audience)}</p><p>${esc(roles.focus)}</p><p>${esc(roles.adapt)}</p><p>${esc(roles.signal)}</p></details>`;
   } else if (earlierPlan) {
@@ -161,11 +189,13 @@ function selectPlatform(key) {
       <p>${esc(earlierPlan.paidOption)} · ${esc(earlierPlan.paidNote)} ${externalLink(earlierPlan.paidSourceUrl, '官方推广资料', 'platform-proof')}</p></details>`;
   }
   panel.innerHTML = `<div><h3 class="platform-name">${esc(platform.label)}</h3>
-      <p>${esc(profileName || '标准视频齐发 · all15')}</p>${externalLink(url, linkLabel, 'platform-account')}
+      <p>${esc(profileName || '标准视频齐发 · all15')}</p>
+      ${platform.boundShop ? `<p>绑定店铺 · ${esc(platform.boundShop)}</p>` : ''}
+      ${externalLink(url, linkLabel, 'platform-account')}
       ${key === 'xhs' ? '<p><a href="#curation" class="platform-proof">查看小红书 2027 九大合集</a></p>' : ''}
     </div>
     <div><dl><div><dt>${esc(DATA.currentOperations.evidenceDate)} · #${esc(DATA.currentOperations.workId)} 平台记录数</dt><dd class="platform-count">${esc(recordedCount(platform))}</dd></div>
-      <div><dt>本片回执</dt><dd>${esc(platform.evidence)} ${externalLink(platform.workUrl, platform.workLinkLabel || '查看本期作品', 'platform-proof')}</dd></div>
+      <div><dt>本片回执${platform.status ? ' · ' + esc(platform.status) : ''}</dt><dd>${esc(platform.evidence)} ${externalLink(platform.workUrl, platform.workLinkLabel || '查看本期作品', 'platform-proof')}</dd></div>
       ${platform.distributionTargets?.length ? `<div><dt>企鹅号一处投稿 · 腾讯系五端同步</dt><dd>${esc(platform.distributionTargets.join('、'))}</dd></div>` : ''}
     </dl>${archive}
     </div>`;

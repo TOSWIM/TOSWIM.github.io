@@ -128,6 +128,14 @@ input:focus-visible, a:focus-visible { outline: 3px solid var(--aqua); outline-o
 .checkpoint-table tbody th { width: 22%; }
 .checkpoint-table td:nth-child(2) { width: 17%; font-weight: 650; font-variant-numeric: tabular-nums; }
 .metric-note + .details, .current-collections + .details { margin-top: 18px; }
+.receipt-status { display: inline-block; margin-inline-end: .55em; padding: 0 .45em; border-radius: 4px; background: var(--aqua-soft); color: var(--aqua); font-size: .88rem; font-weight: 650; }
+.receipt-status.pending { background: var(--warn-soft); color: var(--warn); }
+.batch-notes { margin: 12px 0 0; }
+.batch-notes > div { border-top: 1px solid var(--hair); padding-block: 10px; }
+.batch-notes dt { color: var(--ink); font-weight: 650; }
+.batch-notes dd { margin: 4px 0 0; }
+.geo-pending { margin-top: 16px; }
+.rule-edition a, .checkpoint-table a { color: var(--aqua); text-decoration: underline; text-underline-offset: 3px; }
 .channels-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin: 0; }
 .channels-list > div { padding: 16px 18px; background: var(--surface); border: 1px solid var(--hair); border-radius: 10px; }
 .channels-list dt { font-size: 18px; font-weight: 700; }

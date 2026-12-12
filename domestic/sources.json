@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedOn": "2026-12-06",
-  "scope": "国内 15 个标准视频平台与海外 7 个视频平台共用片库。国内 GEO 图文独立试跑。",
+  "updatedOn": "2026-12-12",
+  "scope": "国内 15 个标准视频平台和海外已入网的 13 个渠道共用片库。国内 GEO 图文在四个活跃平台独立运行。",
   "items": [
     {
       "id": "local-publish-library",
